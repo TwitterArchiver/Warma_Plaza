@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2114589590346482100",
+    "created_at": "2026-10-26T08:10:14.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:10:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114630670458790172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1247054463329656832",
+          "start": 0,
+          "username": "quasarne"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114630670458790172",
+    "in_reply_to_user_id": "1247054463329656832",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114589590346482100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@quasarne ( p′︵‵。)"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 934,
+        "media_key": "3_2114574701783883776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVh6fN7bIAAhth6.jpg",
+        "width": 1024
+      },
+      {
+        "height": 360,
+        "media_key": "16_2114574701788016640",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVh6fN8aMAAQ5cm.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVh6fN8aMAAQ5cm.mp4"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2114589590346482100",
+        "created_at": "2026-10-26T08:10:14.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:10:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114630670458790172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1247054463329656832",
+              "start": 0,
+              "username": "quasarne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114630670458790172",
+        "in_reply_to_user_id": "1247054463329656832",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114589590346482100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@quasarne ( p′︵‵。)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114574701783883776",
+            "16_2114574701788016640"
+          ]
+        },
+        "author_id": "1247054463329656832",
+        "conversation_id": "2114589590346482100",
+        "created_at": "2026-10-26T05:27:00.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:27:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114589590346482100"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "中推人物志"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UrIJES3JQl",
+              "end": 122,
+              "expanded_url": "https://x.com/quasarne/status/2114589590346482100/photo/1",
+              "media_key": "3_2114574701783883776",
+              "start": 99,
+              "url": "https://t.co/UrIJES3JQl"
+            },
+            {
+              "display_url": "pic.x.com/UrIJES3JQl",
+              "end": 122,
+              "expanded_url": "https://x.com/quasarne/status/2114589590346482100/photo/1",
+              "media_key": "16_2114574701788016640",
+              "start": 99,
+              "url": "https://t.co/UrIJES3JQl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114589590346482100",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114574701783883776"
+          },
+          {
+            "media_key": "16_2114574701788016640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2594,
+          "like_count": 55,
+          "quote_count": 2,
+          "reply_count": 17,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "#中推人物志\n川和喵醬（俗稱喵醬），北京人，中推元老級支黑。因堅定的擁日反華立場聞名牆內外。在我印象中，疑似是「支黑」的創始人。\n\n9月16日是他最後一次發帖，直到現在杳無音信。據說已被中共逮捕。 https://t.co/UrIJES3JQl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2114630670458790172",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5560,
+          "following_count": 7499,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 594,
+          "tweet_count": 14560
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "🏳️‍🌈extraSAD AD｜想留德｜Wikipedist｜數碼/科幻/政治/Splatoon｜绝望商科牲｜🌐漢(吳&普)/English｜想当QQ空间来的｜旗帜鲜明支持enby🌹\nⒶ @jongenKim｜🟡里推 ｜YAA @kyrinxo\n自介@亮點",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 94,
+                "username": "jongenKim"
+              },
+              {
+                "end": 122,
+                "start": 114,
+                "username": "kyrinxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/quasarne",
+                "end": 23,
+                "expanded_url": "http://t.me/quasarne",
+                "start": 0,
+                "url": "https://t.co/WxM49mxYKQ"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "location": "北京市西城区长安街174号",
+        "most_recent_tweet_id": "2114627528845586572",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2113982591153901710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1761396959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1631,
+          "following_count": 1158,
+          "like_count": 94025,
+          "listed_count": 6,
+          "media_count": 2057,
+          "tweet_count": 24957
+        },
+        "url": "https://t.co/WxM49mxYKQ",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2114230541482701211",
+    "created_at": "2026-10-26T13:57:29.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T14:57:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114718060468707493"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2054197521690611712",
+          "start": 0,
+          "username": "LoveYvonneMom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114718060468707493",
+    "in_reply_to_user_id": "2054197521690611712",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114230541482701211",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LoveYvonneMom ( p′︵‵。)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2114230541482701211",
+        "created_at": "2026-10-26T13:57:29.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:57:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114718060468707493"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2054197521690611712",
+              "start": 0,
+              "username": "LoveYvonneMom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114718060468707493",
+        "in_reply_to_user_id": "2054197521690611712",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114230541482701211",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LoveYvonneMom ( p′︵‵。)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054197521690611712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2114230541482701211",
+        "created_at": "2026-10-25T05:40:16.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:40:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114230541482701211"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhiyun114514/s…",
+              "end": 180,
+              "expanded_url": "https://twitter.com/zhiyun114514/status/2113978708482462096",
+              "start": 157,
+              "url": "https://t.co/vVukd1tmQP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114230541482701211",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 169,
+          "impression_count": 96574,
+          "like_count": 1796,
+          "quote_count": 1,
+          "reply_count": 56,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113978708482462096",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "扫黑除恶 反腐倡廉 脱贫攻坚 乡村振兴\n全面小康 长江渔禁 绿水青山 八项规定\n西电东送 西气东输 南水北调 东数西算\n京津冀协同 长三角一体 粤港澳大湾区\n退耕还林 湿地保护 光伏发展 风电建设\n深海探测 节能降碳 人才强国 碳中和\n\n以德报怨 执政为民\n伟大的、光荣的、正确的中国共产党万岁     -习近平 https://t.co/vVukd1tmQP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2114718060468707493",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5561,
+          "following_count": 7499,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 594,
+          "tweet_count": 14607
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-05-12T13:50:57.000Z",
+        "description": "中国几千年来是世界上头一等的强国，我们的文明、进步比各国是领先的。\n当中国顶强盛的时代，正所谓“千邦进贡，万国来朝”。那个时候，中国的文明在世界是第一的，中国是世界上头一等的强国。  —— 孙中山（Sun Yat-sen）《孙中山全集·勉励国民》1924.5.30",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "en.wikipedia.org/wiki/Sino",
+                "end": 23,
+                "expanded_url": "https://en.wikipedia.org/wiki/Sino",
+                "start": 0,
+                "url": "https://t.co/vXSshWlnoh"
+              }
+            ]
+          }
+        },
+        "id": "2054197521690611712",
+        "is_identity_verified": false,
+        "location": "人代會與賽里斯人民(C·P·Q·S)",
+        "most_recent_tweet_id": "2114718038843093108",
+        "name": "塔衛貳方臉💓Yvonne —— 泰拉後壹佰貳拾叁年實現瓦伊凡种族偉大復興的肆號谷地夢與武陵式現代化",
+        "pinned_tweet_id": "2100588524994994594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054197521690611712/1792861101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111031330255646720/dnuGvwZ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1005,
+          "following_count": 3302,
+          "like_count": 7120,
+          "listed_count": 2,
+          "media_count": 224,
+          "tweet_count": 5307
+        },
+        "url": "https://t.co/vXSshWlnoh",
+        "username": "LoveYvonneMom",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

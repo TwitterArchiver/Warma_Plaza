@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2119980315074843097",
+    "created_at": "2026-11-10T10:56:14.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T11:56:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120108264868483225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2012159603660947456",
+          "start": 0,
+          "username": "Shinkai26421_9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120108264868483225",
+    "in_reply_to_user_id": "2012159603660947456",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119980315074843097",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shinkai26421_9 Õ_Õ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1264,
+        "media_key": "3_2119980307638341633",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuu24-bUAEwSmX.jpg",
+        "width": 843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2119980315074843097",
+        "created_at": "2026-11-10T10:56:14.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T11:56:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120108264868483225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2012159603660947456",
+              "start": 0,
+              "username": "Shinkai26421_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120108264868483225",
+        "in_reply_to_user_id": "2012159603660947456",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119980315074843097",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shinkai26421_9 Õ_Õ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119980307638341633"
+          ]
+        },
+        "author_id": "2012159603660947456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2119980315074843097",
+        "created_at": "2026-11-10T02:27:49.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:27:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119980315074843097"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iwlAGVgD2D",
+              "end": 122,
+              "expanded_url": "https://x.com/Shinkai26421_9/status/2119980315074843097/photo/1",
+              "media_key": "3_2119980307638341633",
+              "start": 99,
+              "url": "https://t.co/iwlAGVgD2D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119980315074843097",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119980307638341633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1146,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "各位好久不見 前幾個月被🕷️舉報\n\n然後加上生活太忙就淡推了\n\n目前有打算繼續維持淡推狀態 因為現實生活太忙了 但有空上來就會罵罵🕷️\n\n至於YouTube頻道可能要 我真的有閒情逸致才有辦法更新 https://t.co/iwlAGVgD2D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2120108264868483225",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5560,
+          "following_count": 7498,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 596,
+          "tweet_count": 15180
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-16T13:46:58.000Z",
+        "description": "★ 親米親日 ★ 元台湾籍の日本兵 \n@chinagotohell64\n(永久備用帳) ★9代目アカウント ★ tâi-oân-lâng káng tâi-oân-ōe ★前帳號 \n@Shinkai2638_8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 19,
+                "username": "chinagotohell64"
+              },
+              {
+                "end": 105,
+                "start": 91,
+                "username": "Shinkai2638_8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@shinagotohell…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@shinagotohell1213?si=38f0R7mGhPfJCQ9T",
+                "start": 0,
+                "url": "https://t.co/gP6L7jbjkV"
+              }
+            ]
+          }
+        },
+        "id": "2012159603660947456",
+        "is_identity_verified": false,
+        "location": "大日本帝國高雄州",
+        "most_recent_tweet_id": "2120103110240788846",
+        "name": "新海輝⁹🎌",
+        "pinned_tweet_id": "2046558353506398317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012159603660947456/1776772161",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068121719689379840/q3SJ6As1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 587,
+          "like_count": 5865,
+          "listed_count": 3,
+          "media_count": 277,
+          "tweet_count": 1532
+        },
+        "url": "https://t.co/gP6L7jbjkV",
+        "username": "Shinkai26421_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

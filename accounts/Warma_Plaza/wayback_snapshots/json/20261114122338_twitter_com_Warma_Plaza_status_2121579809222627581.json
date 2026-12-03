@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2121548143204708506",
+    "created_at": "2026-11-14T12:23:38.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:23:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121579809222627581"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2120509008029310976",
+          "start": 0,
+          "username": "bghtmqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121579809222627581",
+    "in_reply_to_user_id": "2120509008029310976",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121548143204708506",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bghtmqwq V(^_^)V"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 180138,
+        "height": 1080,
+        "media_key": "13_2121547807618211841",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121547807618211841/img/HvlGAMpDROYBzvAZ.jpg",
+        "public_metrics": {
+          "view_count": 174
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121547807618211841/vid/avc1/432x270/tOGkiK3rEG8HUu8a.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121547807618211841/vid/avc1/576x360/b5egxuh4yHpi_J0Y.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121547807618211841/vid/avc1/1152x720/tsqaBP4IZauZddIe.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121547807618211841/pl/zbnmnBhg25g7r598.m3u8?tag=14"
+          }
+        ],
+        "width": 1728
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2121548143204708506",
+        "created_at": "2026-11-14T12:23:38.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:23:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121579809222627581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121579809222627581",
+        "in_reply_to_user_id": "2120509008029310976",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121548143204708506",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq V(^_^)V"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121547807618211841"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "conversation_id": "2121548143204708506",
+        "created_at": "2026-11-14T10:17:48.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T11:17:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121548143204708506"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lGSFTvaPDU",
+              "end": 35,
+              "expanded_url": "https://x.com/bghtmqwq/status/2121548143204708506/video/1",
+              "media_key": "13_2121547807618211841",
+              "start": 12,
+              "url": "https://t.co/lGSFTvaPDU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121548143204708506",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2121547807618211841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 323,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "跨圈人物志极速版（6） https://t.co/lGSFTvaPDU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2121579809222627581",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5559,
+          "following_count": 7498,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 597,
+          "tweet_count": 15271
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121562068671479926",
+        "name": "冰棍好烫喵qwq🍥",
+        "pinned_tweet_id": "2120821136028238335",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 61,
+          "like_count": 620,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 188
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2125557018228588931",
+    "created_at": "2026-11-25T15:10:34.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:10:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125608087369429317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1996945661816983553",
+          "start": 0,
+          "username": "koyukiNiHaHa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125608087369429317",
+    "in_reply_to_user_id": "1996945661816983553",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125557018228588931",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@koyukiNiHaHa (≖_≖ )"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2125557018228588931",
+        "created_at": "2026-11-25T15:10:34.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:10:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125608087369429317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1996945661816983553",
+              "start": 0,
+              "username": "koyukiNiHaHa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125608087369429317",
+        "in_reply_to_user_id": "1996945661816983553",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125557018228588931",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@koyukiNiHaHa (≖_≖ )"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1996945661816983553",
+        "conversation_id": "2125557018228588931",
+        "created_at": "2026-11-25T11:47:38.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:47:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125557018228588931"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125557018228588931",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 551,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近还是和之前一样，每天待在宿舍里，也不想上课，天天玩游戏，睡觉，在心里假装世界与自己无关"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2125608087369429317",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5562,
+          "following_count": 7500,
+          "like_count": 683,
+          "listed_count": 6,
+          "media_count": 601,
+          "tweet_count": 15840
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-05T14:12:14.000Z",
+        "description": "",
+        "id": "1996945661816983553",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125569774109462851",
+        "name": "koyuki nihaha",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1996945661816983553/1785050850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018733123396386816/KLtyvM8F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 185,
+          "like_count": 8993,
+          "listed_count": 4,
+          "media_count": 179,
+          "tweet_count": 1173
+        },
+        "url": "",
+        "username": "koyukiNiHaHa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

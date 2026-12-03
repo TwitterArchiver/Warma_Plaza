@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2113514178543800719",
+    "created_at": "2026-10-23T13:19:31.000Z",
+    "display_text_range": [
+      17,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:19:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113621339223232961"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1660637215335014402",
+          "start": 0,
+          "username": "cngcngyngy38992"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113621339223232961",
+    "in_reply_to_user_id": "1660637215335014402",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113514178543800719",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cngcngyngy38992 (˚ ˃̣̣̥⌓˂̣̣̥ )"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1422,
+        "media_key": "3_2113514165403054080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVS174Ca8AA9Zb1.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1760,
+        "media_key": "3_2113514165415641088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVS174FbAAADWFV.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1690,
+        "media_key": "3_2113514165377859584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVS1738agAAXhUi.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2113514178543800719",
+        "created_at": "2026-10-23T13:19:31.000Z",
+        "display_text_range": [
+          17,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:19:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113621339223232961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1660637215335014402",
+              "start": 0,
+              "username": "cngcngyngy38992"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113621339223232961",
+        "in_reply_to_user_id": "1660637215335014402",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113514178543800719",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cngcngyngy38992 (˚ ˃̣̣̥⌓˂̣̣̥ )"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113514165403054080",
+            "3_2113514165415641088",
+            "3_2113514165377859584"
+          ]
+        },
+        "author_id": "1660637215335014402",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2113514178543800719",
+        "created_at": "2026-10-23T06:13:42.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:13:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113514178543800719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0f6ooJV7l3",
+              "end": 49,
+              "expanded_url": "https://x.com/cngcngyngy38992/status/2113514178543800719/photo/1",
+              "media_key": "3_2113514165403054080",
+              "start": 26,
+              "url": "https://t.co/0f6ooJV7l3"
+            },
+            {
+              "display_url": "pic.x.com/0f6ooJV7l3",
+              "end": 49,
+              "expanded_url": "https://x.com/cngcngyngy38992/status/2113514178543800719/photo/1",
+              "media_key": "3_2113514165415641088",
+              "start": 26,
+              "url": "https://t.co/0f6ooJV7l3"
+            },
+            {
+              "display_url": "pic.x.com/0f6ooJV7l3",
+              "end": 49,
+              "expanded_url": "https://x.com/cngcngyngy38992/status/2113514178543800719/photo/1",
+              "media_key": "3_2113514165377859584",
+              "start": 26,
+              "url": "https://t.co/0f6ooJV7l3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113514178543800719",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113514165403054080"
+          },
+          {
+            "media_key": "3_2113514165415641088"
+          },
+          {
+            "media_key": "3_2113514165377859584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4641,
+          "like_count": 91,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "笑死我了土耳其人用習近平的頭像使用中文反串🤣🤣🤣🤣 https://t.co/0f6ooJV7l3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2113621339223232961",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5538,
+          "following_count": 7500,
+          "like_count": 681,
+          "listed_count": 7,
+          "media_count": 592,
+          "tweet_count": 14410
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-22T13:23:04.000Z",
+        "description": "二次元｜喜歡拿推上畫師的圖｜不精日不支黑｜不定時發評分系列｜互fo私信",
+        "id": "1660637215335014402",
+        "is_identity_verified": false,
+        "location": "SIDE 6",
+        "most_recent_tweet_id": "2113514178543800719",
+        "name": "瓜子Online_瑪秋Mode",
+        "pinned_tweet_id": "1960011339298156743",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1660637215335014402/1762850976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101649981207937024/NnT0G6Y9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4379,
+          "following_count": 4264,
+          "like_count": 16027,
+          "listed_count": 19,
+          "media_count": 1439,
+          "tweet_count": 6829
+        },
+        "url": "",
+        "username": "cngcngyngy38992",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

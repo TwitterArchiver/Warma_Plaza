@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2118208939187896548",
+    "created_at": "2026-11-06T09:39:52.000Z",
+    "display_text_range": [
+      11,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:39:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118639493532238149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1870818143071059968",
+          "start": 0,
+          "username": "0xTheo520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118639493532238149",
+    "in_reply_to_user_id": "1870818143071059968",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118208939187896548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0xTheo520 (´ . .̫ . `)"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2118197460321652736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVZXhKbUAAtu_i.jpg",
+        "width": 460
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2118197460330061824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVZXhMboAA4_QX.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2118197460350943232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVZXhRaQAAr-hz.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2118208939187896548",
+        "created_at": "2026-11-06T09:39:52.000Z",
+        "display_text_range": [
+          11,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118639493532238149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1870818143071059968",
+              "start": 0,
+              "username": "0xTheo520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118639493532238149",
+        "in_reply_to_user_id": "1870818143071059968",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118208939187896548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xTheo520 (´ . .̫ . `)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118197460321652736",
+            "3_2118197460330061824",
+            "3_2118197460350943232"
+          ]
+        },
+        "author_id": "1870818143071059968",
+        "conversation_id": "2118208939187896548",
+        "created_at": "2026-11-05T05:09:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:09:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118208939187896548"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pshkZqTM8M",
+              "end": 31,
+              "expanded_url": "https://x.com/0xTheo520/status/2118208939187896548/photo/1",
+              "media_key": "3_2118197460321652736",
+              "start": 8,
+              "url": "https://t.co/pshkZqTM8M"
+            },
+            {
+              "display_url": "pic.x.com/pshkZqTM8M",
+              "end": 31,
+              "expanded_url": "https://x.com/0xTheo520/status/2118208939187896548/photo/1",
+              "media_key": "3_2118197460330061824",
+              "start": 8,
+              "url": "https://t.co/pshkZqTM8M"
+            },
+            {
+              "display_url": "pic.x.com/pshkZqTM8M",
+              "end": 31,
+              "expanded_url": "https://x.com/0xTheo520/status/2118208939187896548/photo/1",
+              "media_key": "3_2118197460350943232",
+              "start": 8,
+              "url": "https://t.co/pshkZqTM8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118208939187896548",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118197460321652736"
+          },
+          {
+            "media_key": "3_2118197460330061824"
+          },
+          {
+            "media_key": "3_2118197460350943232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 134,
+          "impression_count": 315468,
+          "like_count": 928,
+          "quote_count": 6,
+          "reply_count": 220,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "我操这人疯了吧 https://t.co/pshkZqTM8M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2118639493532238149",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5562,
+          "following_count": 7498,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 595,
+          "tweet_count": 15074
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T13:06:24.000Z",
+        "description": "分享一些觉得有意思的东西，看不惯直接骂没必要划走\n尊重他人命运，放下助人情结，伸手会带来厄运",
+        "id": "1870818143071059968",
+        "is_identity_verified": false,
+        "location": "不含任何建议",
+        "most_recent_tweet_id": "2118638197626577026",
+        "name": "Theo",
+        "pinned_tweet_id": "2118242340540465333",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870818143071059968/1791549859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080976108166791169/IlxXd3m9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11342,
+          "following_count": 3612,
+          "like_count": 9390,
+          "listed_count": 25,
+          "media_count": 902,
+          "tweet_count": 10545
+        },
+        "url": "",
+        "username": "0xTheo520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

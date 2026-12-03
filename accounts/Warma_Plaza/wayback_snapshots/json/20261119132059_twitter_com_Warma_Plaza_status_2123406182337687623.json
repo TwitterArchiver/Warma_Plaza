@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2123287709821321277",
+    "created_at": "2026-11-19T13:20:59.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:20:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123406182337687623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1806102651006062592",
+          "start": 0,
+          "username": "ILoveWildDreams"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123406182337687623",
+    "in_reply_to_user_id": "1806102651006062592",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123287709821321277",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ILoveWildDreams (^.^)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2123287709821321277",
+        "created_at": "2026-11-19T13:20:59.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123406182337687623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1806102651006062592",
+              "start": 0,
+              "username": "ILoveWildDreams"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123406182337687623",
+        "in_reply_to_user_id": "1806102651006062592",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123287709821321277",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ILoveWildDreams (^.^)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1806102651006062592",
+        "conversation_id": "2123287709821321277",
+        "created_at": "2026-11-19T05:30:13.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:30:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123287709821321277"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123287709821321277",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 184,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "新来的蓝v们！告诉你们一个真相\n\n大V互动人员已经固定了😱\n\n根本回不过来的\n\n想被回复的，直接来找我们这些没什么人互动的👀\n\n留言我挨个回访🥹😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2123406182337687623",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 7493,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 597,
+          "tweet_count": 15468
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T23:10:19.000Z",
+        "description": "06年厂二代｜跑了 近百个城市。假期出差。INFJ……打匹克球，跑步，用用AI 。讲点我亲眼看到的\n想赚钱开猪咖！！！\n我在 Tutti 的页面 — https://t.co/CQSQ9fQ52x",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tutti.so/x/@ILoveWildDr…",
+                "end": 98,
+                "expanded_url": "https://tutti.so/x/@ILoveWildDreams",
+                "start": 75,
+                "url": "https://t.co/CQSQ9fQ52x"
+              }
+            ]
+          }
+        },
+        "id": "1806102651006062592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123391553649738185",
+        "name": "林夕",
+        "pinned_tweet_id": "2122227726241485099",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1806102651006062592/1793623235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108714319349481472/Hoz-8xxe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6890,
+          "following_count": 6214,
+          "like_count": 17226,
+          "listed_count": 1,
+          "media_count": 409,
+          "tweet_count": 24715
+        },
+        "url": "",
+        "username": "ILoveWildDreams",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

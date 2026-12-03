@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2118664208074301579",
+    "created_at": "2026-11-07T11:31:38.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T12:31:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119030007251231146"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2091402919358705664",
+          "start": 0,
+          "username": "HenanZhaoZiyang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119030007251231146",
+    "in_reply_to_user_id": "2091402919358705664",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118664208074301579",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HenanZhaoZiyang (T_T)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2118664208074301579",
+        "created_at": "2026-11-07T11:31:38.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:31:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119030007251231146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2091402919358705664",
+              "start": 0,
+              "username": "HenanZhaoZiyang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119030007251231146",
+        "in_reply_to_user_id": "2091402919358705664",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118664208074301579",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HenanZhaoZiyang (T_T)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091402919358705664",
+        "conversation_id": "2118664208074301579",
+        "created_at": "2026-11-06T11:18:04.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118664208074301579"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118664208074301579",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 11434,
+          "like_count": 186,
+          "quote_count": 0,
+          "reply_count": 42,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "澄清说明\n没被警哥拘留 被留派出所教育了三天手机又被扣了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2119030007251231146",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 7491,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 595,
+          "tweet_count": 15086
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-23T05:51:57.000Z",
+        "description": "中华人民共和国国务院总理 中国共产党中央委员会总书记 中央政治局常委 中共中央军事委员会第一副主席 中国中央军委副主席\n皮下是人本主义的左翼改革派 社会民主主义 人道主义左 \n精神状态：中度焦虑中度抑郁\n小号@HunanCaiE1218",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 104,
+                "username": "HunanCaiE1218"
+              }
+            ]
+          }
+        },
+        "id": "2091402919358705664",
+        "is_identity_verified": false,
+        "location": "雏草姬根据地",
+        "most_recent_tweet_id": "2118761805338329374",
+        "name": "赵紫阳",
+        "pinned_tweet_id": "2106846433353842730",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091402919358705664/1787767950",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100438363383984128/z4iyJIKZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 648,
+          "following_count": 716,
+          "like_count": 14757,
+          "listed_count": 2,
+          "media_count": 255,
+          "tweet_count": 2296
+        },
+        "url": "",
+        "username": "HenanZhaoZiyang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

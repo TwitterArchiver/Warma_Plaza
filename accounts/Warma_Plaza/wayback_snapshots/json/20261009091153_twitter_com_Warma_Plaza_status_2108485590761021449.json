@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2108284080467169601",
+    "created_at": "2026-10-09T09:11:53.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T10:11:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108485590761021449"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2065814331250651136",
+          "start": 0,
+          "username": "RenChanXoX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108485590761021449",
+    "in_reply_to_user_id": "2065814331250651136",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108284080467169601",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RenChanXoX ⊙᎔⊙"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2108284080467169601",
+        "created_at": "2026-10-09T09:11:53.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108485590761021449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2065814331250651136",
+              "start": 0,
+              "username": "RenChanXoX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108485590761021449",
+        "in_reply_to_user_id": "2065814331250651136",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108284080467169601",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RenChanXoX ⊙᎔⊙"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065814331250651136",
+        "conversation_id": "2108284080467169601",
+        "created_at": "2026-10-08T19:51:09.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T20:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108284080467169601"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108284080467169601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1379,
+          "like_count": 46,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "初中纳粹小鬼能不能不要发西海了 你们这帮大傻逼😓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2108485590761021449",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5515,
+          "following_count": 7503,
+          "like_count": 679,
+          "listed_count": 7,
+          "media_count": 588,
+          "tweet_count": 13674
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T15:12:55.000Z",
+        "description": "@RenChanT_T ⬅️💗follow me\n这是我的三代目👀\nI want to make more friends🥰\nFXXK U Elon Musk🤮👎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "RenChanT_T"
+              }
+            ]
+          }
+        },
+        "id": "2065814331250651136",
+        "is_identity_verified": false,
+        "location": "China🇨🇳",
+        "most_recent_tweet_id": "2108459095837814956",
+        "name": "汪洋ノ蓮華🌹🏳️‍🌈",
+        "pinned_tweet_id": "2104469566353224052",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065814331250651136/1787919873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104469909090746368/ta9XXRx1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 393,
+          "like_count": 7420,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 884
+        },
+        "url": "",
+        "username": "RenChanXoX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

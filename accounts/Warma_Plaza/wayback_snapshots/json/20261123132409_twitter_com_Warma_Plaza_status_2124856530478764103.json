@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124856516817952768"
+      ]
+    },
+    "author_id": "1628965541057642496",
+    "context_annotations": [
+      {
+        "domain": {
+          "id": "6",
+          "name": "Sports Event"
+        },
+        "entity": {
+          "id": "1284174028442230785",
+          "name": "Winter Olympics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1284174028442230785",
+          "name": "Winter Olympics"
+        }
+      }
+    ],
+    "conversation_id": "2124856530478764103",
+    "created_at": "2026-11-23T13:24:09.000Z",
+    "display_text_range": [
+      0,
+      179
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:24:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124856530478764103"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dOxO8AnbRt",
+          "end": 203,
+          "expanded_url": "https://x.com/Warma_Plaza/status/2124856530478764103/photo/1",
+          "media_key": "3_2124856516817952768",
+          "start": 180,
+          "url": "https://t.co/dOxO8AnbRt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124856530478764103",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "alt_text": "2020年B站拜年祭节选视频封面~☚⍢⃝☚\n图源自：四迹≽^• ˕ • ྀི≼",
+        "media_key": "3_2124856516817952768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "晚上好~≽^• ˕ • ྀི≼\n自2020年B站拜年祭《诸神的奥运》播出后，Warma本尊一路高歌，最终走到了今天515W+的体量...\n（悄悄话：其实沃玛已经办过一次“赛博奥运会”啦˶&gt;ᗜ&lt;˶）\n如今，六年过去，如果再来一次Warma 2026(冬奥版)，不知道会咋样呢?(≖֊≖)\n(含冬奥元素+田径/举重/球类比赛/跳高等)\nSports~ https://t.co/dOxO8AnbRt"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "2020年B站拜年祭节选视频封面~☚⍢⃝☚\n图源自：四迹≽^• ˕ • ྀི≼",
+        "height": 787,
+        "media_key": "3_2124856516817952768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0BvnuboAAGMqG.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124856516817952768"
+          ]
+        },
+        "author_id": "1628965541057642496",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "id": "1284174028442230785",
+              "name": "Winter Olympics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1284174028442230785",
+              "name": "Winter Olympics"
+            }
+          }
+        ],
+        "conversation_id": "2124856530478764103",
+        "created_at": "2026-11-23T13:24:09.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:24:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124856530478764103"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dOxO8AnbRt",
+              "end": 203,
+              "expanded_url": "https://x.com/Warma_Plaza/status/2124856530478764103/photo/1",
+              "media_key": "3_2124856516817952768",
+              "start": 180,
+              "url": "https://t.co/dOxO8AnbRt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124856530478764103",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "2020年B站拜年祭节选视频封面~☚⍢⃝☚\n图源自：四迹≽^• ˕ • ྀི≼",
+            "media_key": "3_2124856516817952768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "晚上好~≽^• ˕ • ྀི≼\n自2020年B站拜年祭《诸神的奥运》播出后，Warma本尊一路高歌，最终走到了今天515W+的体量...\n（悄悄话：其实沃玛已经办过一次“赛博奥运会”啦˶&gt;ᗜ&lt;˶）\n如今，六年过去，如果再来一次Warma 2026(冬奥版)，不知道会咋样呢?(≖֊≖)\n(含冬奥元素+田径/举重/球类比赛/跳高等)\nSports~ https://t.co/dOxO8AnbRt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2124856530478764103",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5560,
+          "following_count": 7501,
+          "like_count": 683,
+          "listed_count": 6,
+          "media_count": 599,
+          "tweet_count": 15709
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

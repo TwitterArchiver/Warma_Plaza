@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2111429830457897068",
+    "created_at": "2026-10-17T12:37:13.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T13:37:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111436368358576219"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1467766098443464704",
+          "start": 0,
+          "username": "BlueberryTV3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111436368358576219",
+    "in_reply_to_user_id": "1467766098443464704",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111429830457897068",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BlueberryTV3 Õ_Õ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11833,
+        "height": 1920,
+        "media_key": "13_2111429257104891904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111429257104891904/img/2sII4MM2dzmom59m.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111429257104891904/vid/avc1/320x568/4Ih6RRdXbldubEwa.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111429257104891904/vid/avc1/480x852/rOA_WtzW6zSYCKF_.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111429257104891904/vid/avc1/720x1280/LKWXXWEw8WyR3wcR.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111429257104891904/pl/FcPAIpCzLDEHsHc2.m3u8?tag=14"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2111429830457897068",
+        "created_at": "2026-10-17T12:37:13.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111436368358576219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1467766098443464704",
+              "start": 0,
+              "username": "BlueberryTV3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111436368358576219",
+        "in_reply_to_user_id": "1467766098443464704",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111429830457897068",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BlueberryTV3 Õ_Õ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111429257104891904"
+          ]
+        },
+        "author_id": "1467766098443464704",
+        "conversation_id": "2111429830457897068",
+        "created_at": "2026-10-17T12:11:14.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:11:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111429830457897068"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 130,
+              "start": 124,
+              "tag": "Funny"
+            },
+            {
+              "end": 137,
+              "start": 131,
+              "tag": "video"
+            },
+            {
+              "end": 144,
+              "start": 138,
+              "tag": "Viral"
+            },
+            {
+              "end": 149,
+              "start": 145,
+              "tag": "fun"
+            },
+            {
+              "end": 155,
+              "start": 150,
+              "tag": "life"
+            },
+            {
+              "end": 160,
+              "start": 156,
+              "tag": "FYP"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/krUfRhPabB",
+              "end": 184,
+              "expanded_url": "https://x.com/BlueberryTV3/status/2111429830457897068/video/1",
+              "media_key": "13_2111429257104891904",
+              "start": 161,
+              "url": "https://t.co/krUfRhPabB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111429830457897068",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111429257104891904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一位妈妈分享自家初中生儿子干饭名场面，正值青春期的孩子胃口超大，直接拿起六个馒头，用力挤压叠在一起，压成超大一个馒头准备吃掉。餐桌上摆满好几道家常菜，少年大口干饭的模样活力满满。妈妈无奈感慨，孩子饭量实在惊人，都快要养不起了（来源：新派SHEGO）#Funny #video #Viral #fun #life #FYP https://t.co/krUfRhPabB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2111436368358576219",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5522,
+          "following_count": 7501,
+          "like_count": 680,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 13975
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-06T08:01:36.000Z",
+        "description": "Blueberry TV of ZTV WORLD, is the media outlet of a strong slate of high-quality contents produced by Zhejiang Media Group",
+        "id": "1467766098443464704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111429830457897068",
+        "name": "Blueberry TV",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1467766098443464704/1742349229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1467766739043700736/9wsIlFNF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21102,
+          "following_count": 626,
+          "like_count": 239,
+          "listed_count": 4,
+          "media_count": 18839,
+          "tweet_count": 18934
+        },
+        "url": "",
+        "username": "BlueberryTV3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

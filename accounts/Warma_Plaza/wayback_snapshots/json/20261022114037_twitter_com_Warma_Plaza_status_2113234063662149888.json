@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2113179098692440271",
+    "created_at": "2026-10-22T11:40:37.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:40:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113234063662149888"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1884513420965482496",
+          "start": 0,
+          "username": "cool_light_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113234063662149888",
+    "in_reply_to_user_id": "1884513420965482496",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113179098692440271",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cool_light_ （︶︿︶）\n抱抱~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2113179098692440271",
+        "created_at": "2026-10-22T11:40:37.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:40:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113234063662149888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1884513420965482496",
+              "start": 0,
+              "username": "cool_light_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113234063662149888",
+        "in_reply_to_user_id": "1884513420965482496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113179098692440271",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cool_light_ （︶︿︶）\n抱抱~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884513420965482496",
+        "conversation_id": "2113179098692440271",
+        "created_at": "2026-10-22T08:02:12.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:02:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113179098692440271"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113179098692440271",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "两天划了23刀。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2113234063662149888",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5531,
+          "following_count": 7500,
+          "like_count": 682,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14341
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-29T08:06:46.000Z",
+        "description": "神的诞生日 2011.11.1丨神的名字 冷光丨hrt：2026.8.19丨重抑重焦丨🔪✋丨💊丨希望能和大家交朋友呢喵呜丨友一切丨励志关注全世界的trans丨文拉法辛 阿立哌唑 碳酸锂重度依赖丨心理委员 可以找我倾诉丨棍母",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/coollight",
+                "end": 23,
+                "expanded_url": "https://ngl.link/coollight",
+                "start": 0,
+                "url": "https://t.co/cegg0LGnRf"
+              }
+            ]
+          }
+        },
+        "id": "1884513420965482496",
+        "is_identity_verified": false,
+        "location": "向我发送匿名消息→",
+        "most_recent_tweet_id": "2113222879856972021",
+        "name": "昨日的梦是否醒来🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884513420965482496/1792052879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110569323505049600/Jri7wgUj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 594,
+          "like_count": 963,
+          "listed_count": 1,
+          "media_count": 14,
+          "tweet_count": 252
+        },
+        "url": "https://t.co/cegg0LGnRf",
+        "username": "cool_light_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

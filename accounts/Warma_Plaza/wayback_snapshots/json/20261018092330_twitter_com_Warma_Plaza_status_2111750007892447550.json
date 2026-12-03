@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2111398743471956339",
+    "created_at": "2026-10-18T09:23:30.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T10:23:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111750007892447550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1733714608500969472",
+          "start": 0,
+          "username": "FT_Changyi1644"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111750007892447550",
+    "in_reply_to_user_id": "1733714608500969472",
+    "lang": "th",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111398743471956339",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FT_Changyi1644 (╥╯﹏╰╥)ง"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111398701155631104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0x7pmaQAAFA3j.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111398701210189824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0x7pzawAAX5hk.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2111398743471956339",
+        "created_at": "2026-10-18T09:23:30.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:23:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111750007892447550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1733714608500969472",
+              "start": 0,
+              "username": "FT_Changyi1644"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111750007892447550",
+        "in_reply_to_user_id": "1733714608500969472",
+        "lang": "th",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111398743471956339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FT_Changyi1644 (╥╯﹏╰╥)ง"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111398701155631104",
+            "3_2111398701210189824"
+          ]
+        },
+        "author_id": "1733714608500969472",
+        "conversation_id": "2111398743471956339",
+        "created_at": "2026-10-17T10:07:42.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:07:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111398743471956339"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1uEQ1DTGfp",
+              "end": 31,
+              "expanded_url": "https://x.com/FT_Changyi1644/status/2111398743471956339/photo/1",
+              "media_key": "3_2111398701155631104",
+              "start": 8,
+              "url": "https://t.co/1uEQ1DTGfp"
+            },
+            {
+              "display_url": "pic.x.com/1uEQ1DTGfp",
+              "end": 31,
+              "expanded_url": "https://x.com/FT_Changyi1644/status/2111398743471956339/photo/1",
+              "media_key": "3_2111398701210189824",
+              "start": 8,
+              "url": "https://t.co/1uEQ1DTGfp"
+            },
+            {
+              "display_url": "x.com/ft_changyi1644…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/ft_changyi1644/status/2111125362927431879",
+              "start": 32,
+              "url": "https://t.co/DQGO4HhNF3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111398743471956339",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111398701155631104"
+          },
+          {
+            "media_key": "3_2111398701210189824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 50910,
+          "like_count": 86,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111125362927431879",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我他妈不行了😂 https://t.co/1uEQ1DTGfp https://t.co/DQGO4HhNF3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2111750007892447550",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5524,
+          "following_count": 7500,
+          "like_count": 680,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14044
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-10T05:05:56.000Z",
+        "description": "📕💐🚩熬夜革命战友@xiangjiaogo🚩💐📕 ；此人没有经历过大风大浪，以后要补课；讨论欢迎你，吵架我给你跪了；戴维集团资深老员工；志愿是吃饱喝足；小号@jingyuntian",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 9,
+                "username": "xiangjiaogo"
+              },
+              {
+                "end": 90,
+                "start": 78,
+                "username": "jingyuntian"
+              }
+            ]
+          }
+        },
+        "id": "1733714608500969472",
+        "is_identity_verified": false,
+        "location": "北京市东城区景山前街4号",
+        "most_recent_tweet_id": "2111728066590609837",
+        "name": "景",
+        "pinned_tweet_id": "2035350308638064895",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1733714608500969472/1775197944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086645398807126016/yvfbPetl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 854,
+          "following_count": 736,
+          "like_count": 17667,
+          "listed_count": 5,
+          "media_count": 977,
+          "tweet_count": 14065
+        },
+        "url": "",
+        "username": "FT_Changyi1644",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

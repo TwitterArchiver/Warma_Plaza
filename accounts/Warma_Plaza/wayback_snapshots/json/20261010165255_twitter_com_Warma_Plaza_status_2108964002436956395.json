@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2108950688684274005",
+    "created_at": "2026-10-10T16:52:55.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T17:52:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108964002436956395"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108964002436956395",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108950688684274005",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele （︶︿︶）"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14100,
+        "height": 690,
+        "media_key": "13_2108756186648694784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108756186648694784/img/IKnRaaYkc20RKul0.jpg",
+        "public_metrics": {
+          "view_count": 5746
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108756186648694784/vid/avc1/320x574/aNcWJ1s3VLZdIAv7.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108756186648694784/vid/avc1/384x690/NZriI6FAT2qGuoBS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108756186648694784/pl/JMjDmfP4fZP3fE_8.m3u8?v=d14"
+          }
+        ],
+        "width": 384
+      },
+      {
+        "height": 1048,
+        "media_key": "3_2108756270916476928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPOp93aoAABuUt.jpg",
+        "width": 591
+      },
+      {
+        "height": 1048,
+        "media_key": "3_2108756304923938817",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPOr8jbUAEVnuT.jpg",
+        "width": 591
+      },
+      {
+        "height": 1048,
+        "media_key": "3_2108756394665267200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPOxK3bUAAhh5M.jpg",
+        "width": 591
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2108950688684274005",
+        "created_at": "2026-10-10T16:52:55.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:52:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108964002436956395"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108964002436956395",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108950688684274005",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele （︶︿︶）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108756186648694784",
+            "3_2108756270916476928",
+            "3_2108756304923938817",
+            "3_2108756394665267200"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108950688684274005",
+        "created_at": "2026-10-10T16:00:01.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108950688684274005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/feyNptLAuq",
+              "end": 167,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2108950688684274005/video/1",
+              "media_key": "13_2108756186648694784",
+              "start": 144,
+              "url": "https://t.co/feyNptLAuq"
+            },
+            {
+              "display_url": "pic.x.com/feyNptLAuq",
+              "end": 167,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2108950688684274005/video/1",
+              "media_key": "3_2108756270916476928",
+              "start": 144,
+              "url": "https://t.co/feyNptLAuq"
+            },
+            {
+              "display_url": "pic.x.com/feyNptLAuq",
+              "end": 167,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2108950688684274005/video/1",
+              "media_key": "3_2108756304923938817",
+              "start": 144,
+              "url": "https://t.co/feyNptLAuq"
+            },
+            {
+              "display_url": "pic.x.com/feyNptLAuq",
+              "end": 167,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2108950688684274005/video/1",
+              "media_key": "3_2108756394665267200",
+              "start": 144,
+              "url": "https://t.co/feyNptLAuq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108950688684274005",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108756186648694784"
+          },
+          {
+            "media_key": "3_2108756270916476928"
+          },
+          {
+            "media_key": "3_2108756304923938817"
+          },
+          {
+            "media_key": "3_2108756394665267200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "抖音AI短片讽刺原生家庭：孩子背着父母拼命跑，仍被嫌“落后了”\n\n9月17日，一网友上传一段AI短片中，年轻人背着装有父母的背篓拼命奔跑，旁边汽车、快艇驶过。\n视频字幕从“好好学习”“马上就要翻身了”，变成“快点”“落后了”。\n标题写着“马上就要翻身了”，画面中的年轻人却始终弯腰负重。\n\n评论区网友评论：\n“逼自己很难，逼小孩简单”\n“父母经常讲，不要攀比，能用就行，然后下一句就是，你看看别人家孩子。” \n\n还有网友自述，父母小时候要求自己当厂长、考清华北大，而自己直到前几年才还清父母结婚时欠下的债。\n也有人注意到片中年轻人的浅色头发，评论：“这种家庭不允许孩子有这个头发。”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 12627,
+          "like_count": 55,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "抖音AI短片讽刺原生家庭：孩子背着父母拼命跑，仍被嫌“落后了”\n\n9月17日，一网友上传一段AI短片中，年轻人背着装有父母的背篓拼命奔跑，旁边汽车、快艇驶过。\n视频字幕从“好好学习”“马上就要翻身了”，变成“快点”“落后了”。\n标题写着“马上就要翻身了”，画面中的年轻人却始终弯腰负重。 https://t.co/feyNptLAuq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2108964002436956395",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5512,
+          "following_count": 7499,
+          "like_count": 680,
+          "listed_count": 7,
+          "media_count": 588,
+          "tweet_count": 13750
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2108950688684274005",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2092920054601990188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2267985,
+          "following_count": 1085,
+          "like_count": 10593,
+          "listed_count": 8924,
+          "media_count": 54932,
+          "tweet_count": 62295
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

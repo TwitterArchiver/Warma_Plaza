@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2113231787476574291",
+    "created_at": "2026-10-22T11:41:00.000Z",
+    "display_text_range": [
+      29,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:41:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113234161053950428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2057345121834946560",
+          "start": 0,
+          "username": "maybe_fuckU"
+        },
+        {
+          "end": 28,
+          "id": "1924764782571216896",
+          "start": 13,
+          "username": "zhngjing372508"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113234161053950428",
+    "in_reply_to_user_id": "2057345121834946560",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113231787476574291",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@maybe_fuckU @zhngjing372508 (⇀‸↼‶)"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [zhngjing372508].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "zhngjing372508",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "zhngjing372508"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113231771768926208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVO1GZxbMAA56em.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2113231787476574291",
+        "created_at": "2026-10-22T11:41:00.000Z",
+        "display_text_range": [
+          29,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:41:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113234161053950428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2057345121834946560",
+              "start": 0,
+              "username": "maybe_fuckU"
+            },
+            {
+              "end": 28,
+              "id": "1924764782571216896",
+              "start": 13,
+              "username": "zhngjing372508"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113234161053950428",
+        "in_reply_to_user_id": "2057345121834946560",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113231787476574291",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maybe_fuckU @zhngjing372508 (⇀‸↼‶)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113231771768926208"
+          ]
+        },
+        "author_id": "2057345121834946560",
+        "conversation_id": "2113231787476574291",
+        "created_at": "2026-10-22T11:31:34.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:31:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113231787476574291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 20,
+              "id": "1924764782571216896",
+              "start": 5,
+              "username": "zhngjing372508"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GRT5V3InBi",
+              "end": 44,
+              "expanded_url": "https://x.com/maybe_fuckU/status/2113231787476574291/photo/1",
+              "media_key": "3_2113231771768926208",
+              "start": 21,
+              "url": "https://t.co/GRT5V3InBi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113231787476574291",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113231771768926208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "沉痛悼念\n@zhngjing372508 https://t.co/GRT5V3InBi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2113234161053950428",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5531,
+          "following_count": 7500,
+          "like_count": 682,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14342
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T06:18:04.000Z",
+        "description": "大米饭往锅里一倒，瞬间鸡蛋是鸡蛋，米饭是米饭，完了还半盘子油",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/maybe_fucku?s=…",
+                "end": 23,
+                "expanded_url": "https://x.com/maybe_fucku?s=11",
+                "start": 0,
+                "url": "https://t.co/tWTJGrRKAG"
+              }
+            ]
+          }
+        },
+        "id": "2057345121834946560",
+        "is_identity_verified": false,
+        "location": "Brisbane,Australia",
+        "most_recent_tweet_id": "2113231787476574291",
+        "name": "王梦圆🏳️‍🌈🏳️‍⚧️🇦🇺🇺🇸",
+        "pinned_tweet_id": "2109854571292164392",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057345121834946560/1790997205",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107844644369289218/pX4oP-wG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 384,
+          "following_count": 363,
+          "like_count": 250,
+          "listed_count": 3,
+          "media_count": 94,
+          "tweet_count": 702
+        },
+        "url": "https://t.co/tWTJGrRKAG",
+        "username": "maybe_fuckU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

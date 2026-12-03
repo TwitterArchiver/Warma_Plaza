@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2119263805389582634",
+    "created_at": "2026-11-08T07:43:44.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:43:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119335045882392833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1239457591417171973",
+          "start": 0,
+          "username": "GFWfrog"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119335045882392833",
+    "in_reply_to_user_id": "1239457591417171973",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119263805389582634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GFWfrog ⳻_⳺"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 213835,
+        "height": 2340,
+        "media_key": "13_2119263670819500032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119263670819500032/img/bixmRIszCWaVqmsw.jpg",
+        "public_metrics": {
+          "view_count": 10624
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119263670819500032/vid/avc1/320x692/0tBgDoLTu27XrcC6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119263670819500032/pl/QPKineRtxJk-6hcK.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119263670819500032/vid/avc1/480x1040/LOBsuPeKOiXKMXLS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119263670819500032/vid/avc1/720x1560/PgP-RYECv3CpSR21.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119263670819500032/vid/avc1/1080x2340/6T3qf_1XtDF1e1GF.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2119263805389582634",
+        "created_at": "2026-11-08T07:43:44.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:43:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119335045882392833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1239457591417171973",
+              "start": 0,
+              "username": "GFWfrog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119335045882392833",
+        "in_reply_to_user_id": "1239457591417171973",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119263805389582634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GFWfrog ⳻_⳺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119263670819500032"
+          ]
+        },
+        "author_id": "1239457591417171973",
+        "conversation_id": "2119263805389582634",
+        "created_at": "2026-11-08T03:00:39.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T04:00:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119263805389582634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gzkw7ZFAg2",
+              "end": 81,
+              "expanded_url": "https://x.com/GFWfrog/status/2119263805389582634/video/1",
+              "media_key": "13_2119263670819500032",
+              "start": 58,
+              "url": "https://t.co/Gzkw7ZFAg2"
+            },
+            {
+              "display_url": "x.com/GFWfrog/status…",
+              "end": 105,
+              "expanded_url": "https://twitter.com/GFWfrog/status/2119014357015122032",
+              "start": 82,
+              "url": "https://t.co/MjNaN78E31"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119263805389582634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119263670819500032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 20086,
+          "like_count": 251,
+          "quote_count": 2,
+          "reply_count": 45,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119014357015122032",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "北京的大学生和党员们被安排任务集体在抖音发所谓“选民证”了🤔😅？\n\n咋发的文案基本都一模一样，太不走心了吧😅😂…… https://t.co/Gzkw7ZFAg2 https://t.co/MjNaN78E31"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2119335045882392833",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 7492,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 596,
+          "tweet_count": 15149
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-16T07:44:59.000Z",
+        "description": "吾乃 #梁家河时报 总编辑，欢迎私信投稿 或 https://t.co/aVPvX0T16B #墙行来稿 邮箱：gfwfrog@gmail.com #赛博习近平 🤖👉https://t.co/hq2fAhMJLs 电报频道：https://t.co/Evu48wn45r #大自爆运动 #加速主义好 私信互关🐸😘",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 3,
+                "tag": "梁家河时报"
+              },
+              {
+                "end": 52,
+                "start": 47,
+                "tag": "墙行来稿"
+              },
+              {
+                "end": 80,
+                "start": 74,
+                "tag": "赛博习近平"
+              },
+              {
+                "end": 142,
+                "start": 136,
+                "tag": "大自爆运动"
+              },
+              {
+                "end": 149,
+                "start": 143,
+                "tag": "加速主义好"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "gfwbao.com",
+                "end": 46,
+                "expanded_url": "http://gfwbao.com",
+                "start": 23,
+                "url": "https://t.co/aVPvX0T16B"
+              },
+              {
+                "display_url": "t.me/CyberXiJinPing",
+                "end": 106,
+                "expanded_url": "https://t.me/CyberXiJinPing",
+                "start": 83,
+                "url": "https://t.co/hq2fAhMJLs"
+              },
+              {
+                "display_url": "t.me/XueXi_China",
+                "end": 135,
+                "expanded_url": "http://t.me/XueXi_China",
+                "start": 112,
+                "url": "https://t.co/Evu48wn45r"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GFWbao.com",
+                "end": 23,
+                "expanded_url": "http://GFWbao.com",
+                "start": 0,
+                "url": "https://t.co/B3cyU85Q3u"
+              }
+            ]
+          }
+        },
+        "id": "1239457591417171973",
+        "is_identity_verified": false,
+        "location": "墙国",
+        "most_recent_tweet_id": "2119275374026653815",
+        "name": "墙国蛙哈哈🐸",
+        "pinned_tweet_id": "2118976275498872883",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239457591417171973/1764695865",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116080755193348096/X9TQ5dRn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271721,
+          "following_count": 2696,
+          "like_count": 136907,
+          "listed_count": 951,
+          "media_count": 8226,
+          "tweet_count": 15463
+        },
+        "url": "https://t.co/B3cyU85Q3u",
+        "username": "GFWfrog",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2120061267813818822",
+    "created_at": "2026-11-10T11:16:59.000Z",
+    "display_text_range": [
+      10,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T12:16:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120113485539590599"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2026283442259017729",
+          "start": 0,
+          "username": "bigjusir"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120113485539590599",
+    "in_reply_to_user_id": "2026283442259017729",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120061267813818822",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bigjusir (˚ ˃̣̣̥⌓˂̣̣̥ )"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1751,
+        "media_key": "3_2120060874803269632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWv4IhDaUAAmycj.jpg",
+        "width": 943
+      },
+      {
+        "height": 680,
+        "media_key": "3_2120060874786549760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWv4Ig_bMAAurd2.jpg",
+        "width": 510
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2120061267813818822",
+        "created_at": "2026-11-10T11:16:59.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120113485539590599"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2026283442259017729",
+              "start": 0,
+              "username": "bigjusir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120113485539590599",
+        "in_reply_to_user_id": "2026283442259017729",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120061267813818822",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bigjusir (˚ ˃̣̣̥⌓˂̣̣̥ )"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120060874803269632",
+            "3_2120060874786549760"
+          ]
+        },
+        "author_id": "2026283442259017729",
+        "conversation_id": "2120061267813818822",
+        "created_at": "2026-11-10T07:49:29.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T08:49:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120061267813818822"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lCAk1RAlkP",
+              "end": 60,
+              "expanded_url": "https://x.com/bigjusir/status/2120061267813818822/photo/1",
+              "media_key": "3_2120060874803269632",
+              "start": 37,
+              "url": "https://t.co/lCAk1RAlkP"
+            },
+            {
+              "display_url": "pic.x.com/lCAk1RAlkP",
+              "end": 60,
+              "expanded_url": "https://x.com/bigjusir/status/2120061267813818822/photo/1",
+              "media_key": "3_2120060874786549760",
+              "start": 37,
+              "url": "https://t.co/lCAk1RAlkP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120061267813818822",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120060874803269632"
+          },
+          {
+            "media_key": "3_2120060874786549760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 150920,
+          "like_count": 327,
+          "quote_count": 2,
+          "reply_count": 120,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "不上外网根本看不到这么逆天的东西\n\n人大代表玩得这么开放？\n\n这尼玛…… https://t.co/lCAk1RAlkP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2120113485539590599",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5560,
+          "following_count": 7499,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 596,
+          "tweet_count": 15187
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T13:10:10.000Z",
+        "description": "内容创作者，二次元爱好者，时政评论",
+        "id": "2026283442259017729",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120095131374416121",
+        "name": "jusir",
+        "pinned_tweet_id": "2118880621745643627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026283442259017729/1783157974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026287531831259136/bziZOz9V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9740,
+          "following_count": 4925,
+          "like_count": 11745,
+          "listed_count": 29,
+          "media_count": 2083,
+          "tweet_count": 6692
+        },
+        "url": "",
+        "username": "bigjusir",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

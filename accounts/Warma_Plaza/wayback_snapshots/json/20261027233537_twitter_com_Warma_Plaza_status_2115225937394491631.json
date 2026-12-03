@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2115095947080327372",
+    "created_at": "2026-10-27T23:35:37.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T00:35:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115225937394491631"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2085035063952158720",
+          "start": 0,
+          "username": "xwyxwy111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115225937394491631",
+    "in_reply_to_user_id": "2085035063952158720",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115095947080327372",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xwyxwy111 (˚ ˃̣̣̥⌓˂̣̣̥ )"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2115095947080327372",
+        "created_at": "2026-10-27T23:35:37.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T00:35:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115225937394491631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2085035063952158720",
+              "start": 0,
+              "username": "xwyxwy111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115225937394491631",
+        "in_reply_to_user_id": "2085035063952158720",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115095947080327372",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xwyxwy111 (˚ ˃̣̣̥⌓˂̣̣̥ )"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085035063952158720",
+        "conversation_id": "2115095947080327372",
+        "created_at": "2026-10-27T14:59:05.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:59:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115095947080327372"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115095947080327372",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 8260,
+          "like_count": 395,
+          "quote_count": 3,
+          "reply_count": 45,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "傻逼反贼能不能赶紧滚出中国，不仅拉低了中国的文化素质水平，还搞臭了国际名声，一群狗娘养的你们畜牲不如"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2115225937394491631",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5566,
+          "following_count": 7497,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 594,
+          "tweet_count": 14699
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T16:09:20.000Z",
+        "description": "哪里有反贼哪里就有我      台独严父\n坚持一个中国原则\nX——三观最正之人\n爱睡觉",
+        "id": "2085035063952158720",
+        "is_identity_verified": false,
+        "location": "我的世界",
+        "most_recent_tweet_id": "2115109577611997527",
+        "name": "我的世界皓宸",
+        "pinned_tweet_id": "2103809540143632622",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090467648845037568/b-LGGupM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 967,
+          "following_count": 64,
+          "like_count": 234,
+          "listed_count": 2,
+          "media_count": 19,
+          "tweet_count": 332
+        },
+        "url": "",
+        "username": "xwyxwy111",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

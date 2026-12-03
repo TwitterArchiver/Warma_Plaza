@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2107862727561814253",
+    "created_at": "2026-10-08T14:08:20.000Z",
+    "display_text_range": [
+      7,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:08:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108197808293466179"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2032860974617894912",
+          "start": 0,
+          "username": "Yg7bY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108197808293466179",
+    "in_reply_to_user_id": "2032860974617894912",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107862727561814253",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yg7bY (´ . .̫ . `)"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1645,
+        "media_key": "3_2107862710612553728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCh96VacAAvj-P.jpg",
+        "width": 710
+      },
+      {
+        "height": 1302,
+        "media_key": "3_2107862710587428865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCh96PbEAECUuQ.jpg",
+        "width": 602
+      },
+      {
+        "height": 1300,
+        "media_key": "3_2107862710570586112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCh96LaEAAOTYB.jpg",
+        "width": 601
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2107862727561814253",
+        "created_at": "2026-10-08T14:08:20.000Z",
+        "display_text_range": [
+          7,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:08:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108197808293466179"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2032860974617894912",
+              "start": 0,
+              "username": "Yg7bY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108197808293466179",
+        "in_reply_to_user_id": "2032860974617894912",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107862727561814253",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yg7bY (´ . .̫ . `)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107862710612553728",
+            "3_2107862710587428865",
+            "3_2107862710570586112"
+          ]
+        },
+        "author_id": "2032860974617894912",
+        "conversation_id": "2107862727561814253",
+        "created_at": "2026-10-07T15:56:51.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107862727561814253"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dF98MY66nv",
+              "end": 54,
+              "expanded_url": "https://x.com/Yg7bY/status/2107862727561814253/photo/1",
+              "media_key": "3_2107862710612553728",
+              "start": 31,
+              "url": "https://t.co/dF98MY66nv"
+            },
+            {
+              "display_url": "pic.x.com/dF98MY66nv",
+              "end": 54,
+              "expanded_url": "https://x.com/Yg7bY/status/2107862727561814253/photo/1",
+              "media_key": "3_2107862710587428865",
+              "start": 31,
+              "url": "https://t.co/dF98MY66nv"
+            },
+            {
+              "display_url": "pic.x.com/dF98MY66nv",
+              "end": 54,
+              "expanded_url": "https://x.com/Yg7bY/status/2107862727561814253/photo/1",
+              "media_key": "3_2107862710570586112",
+              "start": 31,
+              "url": "https://t.co/dF98MY66nv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107862727561814253",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107862710612553728"
+          },
+          {
+            "media_key": "3_2107862710587428865"
+          },
+          {
+            "media_key": "3_2107862710570586112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 4249,
+          "like_count": 131,
+          "quote_count": 1,
+          "reply_count": 20,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "《类人群星闪耀时》\n\n这在我们粉蛆中已经算是有素质有逻辑的了 https://t.co/dF98MY66nv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2108197808293466179",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5515,
+          "following_count": 7500,
+          "like_count": 678,
+          "listed_count": 7,
+          "media_count": 588,
+          "tweet_count": 13665
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T16:47:11.000Z",
+        "description": "“Give me liberty, or give me death!”\n\n网络异见人士｜体制反对者｜无特定政治立场｜认可自由民主普世价值｜意识形态偏自由主义｜认同在中国实现宪政民主，反对任何形式的极权主义和极端民族主义。欢迎同道交流讨论（可互fo)\n\n铭记六四🕯️，将政治体制改革进行到底！",
+        "id": "2032860974617894912",
+        "is_identity_verified": false,
+        "location": "中華民國淪陷區 ",
+        "most_recent_tweet_id": "2107863030205988915",
+        "name": "Yyyyf🕯️🪧",
+        "pinned_tweet_id": "2093187180013510786",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032860974617894912/1774858251",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038529176232427520/3EbCd_UO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1140,
+          "following_count": 1693,
+          "like_count": 2063,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 2594
+        },
+        "url": "",
+        "username": "Yg7bY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

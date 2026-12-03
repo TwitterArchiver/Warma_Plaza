@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2119028835769565644",
+    "created_at": "2026-11-08T00:53:49.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T01:53:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119231885570347272"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2106732222975995904",
+          "start": 0,
+          "username": "bdx_Alpha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119231885570347272",
+    "in_reply_to_user_id": "2106732222975995904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119028835769565644",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bdx_Alpha (´ . .̫ . `)不是~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2119028835769565644",
+        "created_at": "2026-11-08T00:53:49.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:53:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119231885570347272"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2106732222975995904",
+              "start": 0,
+              "username": "bdx_Alpha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119231885570347272",
+        "in_reply_to_user_id": "2106732222975995904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119028835769565644",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bdx_Alpha (´ . .̫ . `)不是~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106732222975995904",
+        "conversation_id": "2119028835769565644",
+        "created_at": "2026-11-07T11:26:58.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119028835769565644"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119028835769565644",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 280,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真的所有INTP的房间都很邋遢吗🥺）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2119231885570347272",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5558,
+          "following_count": 7494,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 596,
+          "tweet_count": 15136
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T13:04:38.000Z",
+        "description": "中国人🇨🇳/大三学生/准船员/INTP/非二元/友跨🏳️‍⚧️🏳️‍🌈\n生产日期：2006.5.6\n意识形态：温和建制/发展主义/中间偏左/和平反战🕊\n喜欢：二游、术力口、板绘（学不会）\n梦想环游世界\nCN/EN/JP\n友好交流万岁🥰！！（对极端的人除外😡👊）\n\n（↓↓↓航海中，位置日更）",
+        "id": "2106732222975995904",
+        "is_identity_verified": false,
+        "location": "山东-蓬莱港",
+        "most_recent_tweet_id": "2119218344423297221",
+        "name": "破修船的北斗星-天枢🇨🇳🌏🛳",
+        "pinned_tweet_id": "2118705850479235199",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106732222975995904/1791532035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116901017744965633/vhYQqY4i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 189,
+          "like_count": 1229,
+          "listed_count": 1,
+          "media_count": 131,
+          "tweet_count": 1130
+        },
+        "url": "",
+        "username": "bdx_Alpha",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

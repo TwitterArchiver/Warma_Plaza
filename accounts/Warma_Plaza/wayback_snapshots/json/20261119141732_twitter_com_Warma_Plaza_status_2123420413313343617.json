@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2123059904244294118",
+    "created_at": "2026-11-19T14:17:32.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:17:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123420413313343617"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1943276379451330563",
+          "start": 0,
+          "username": "MingQiSJDY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123420413313343617",
+    "in_reply_to_user_id": "1943276379451330563",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123059904244294118",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MingQiSJDY (°_°)"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1008,
+        "media_key": "3_2123059808781914112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXafpcta0AA5ZOH.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1369,
+        "media_key": "3_2123059823633915904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXafqUCaYAAM-5X.jpg",
+        "width": 1080
+      },
+      {
+        "height": 960,
+        "media_key": "3_2123059841422049280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXafrWTbwAAHQ8C.jpg",
+        "width": 1280
+      },
+      {
+        "height": 960,
+        "media_key": "3_2123059870459105280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaftCeaEAAzDdR.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2123059904244294118",
+        "created_at": "2026-11-19T14:17:32.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:17:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123420413313343617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1943276379451330563",
+              "start": 0,
+              "username": "MingQiSJDY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123420413313343617",
+        "in_reply_to_user_id": "1943276379451330563",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123059904244294118",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MingQiSJDY (°_°)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123059808781914112",
+            "3_2123059823633915904",
+            "3_2123059841422049280",
+            "3_2123059870459105280"
+          ]
+        },
+        "author_id": "1943276379451330563",
+        "conversation_id": "2123059904244294118",
+        "created_at": "2026-11-18T14:25:00.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T15:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123059904244294118"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uNJpI9nZAz",
+              "end": 66,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123059904244294118/photo/1",
+              "media_key": "3_2123059808781914112",
+              "start": 43,
+              "url": "https://t.co/uNJpI9nZAz"
+            },
+            {
+              "display_url": "pic.x.com/uNJpI9nZAz",
+              "end": 66,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123059904244294118/photo/2",
+              "media_key": "3_2123059823633915904",
+              "start": 43,
+              "url": "https://t.co/uNJpI9nZAz"
+            },
+            {
+              "display_url": "pic.x.com/uNJpI9nZAz",
+              "end": 66,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123059904244294118/photo/3",
+              "media_key": "3_2123059841422049280",
+              "start": 43,
+              "url": "https://t.co/uNJpI9nZAz"
+            },
+            {
+              "display_url": "pic.x.com/uNJpI9nZAz",
+              "end": 66,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2123059904244294118/photo/4",
+              "media_key": "3_2123059870459105280",
+              "start": 43,
+              "url": "https://t.co/uNJpI9nZAz"
+            },
+            {
+              "display_url": "x.com/MingQiSJDY/sta…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/MingQiSJDY/status/2123024103724683465",
+              "start": 67,
+              "url": "https://t.co/J4KZTJLXPq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123059904244294118",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123059808781914112"
+          },
+          {
+            "media_key": "3_2123059823633915904"
+          },
+          {
+            "media_key": "3_2123059841422049280"
+          },
+          {
+            "media_key": "3_2123059870459105280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 59,
+          "impression_count": 37368,
+          "like_count": 273,
+          "quote_count": 5,
+          "reply_count": 27,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123024103724683465",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "开唐毓文父母名下卡，开出了17张卡，吓哭了。两个公司股东全是唐毓文爹妈，真富二代。。 https://t.co/uNJpI9nZAz https://t.co/J4KZTJLXPq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2123420413313343617",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 7496,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 597,
+          "tweet_count": 15474
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T11:49:48.000Z",
+        "description": "无证断续含糖🍥｜hrt.2k26/2/11 已炸柜\nINFP 社恐 孤僻 自卑 自闭 休学 重度躁狂转双相\n神秘的地雷系恶俗人妖...\n不想当好人的好人，为消灭施暴者尽力。\n爱师@Lonestar6072\n妹妹@xiaosuda567\n小徒弟@aextreme1677194",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 89,
+                "username": "Lonestar6072"
+              },
+              {
+                "end": 117,
+                "start": 105,
+                "username": "xiaosuda567"
+              },
+              {
+                "end": 137,
+                "start": 121,
+                "username": "aextreme1677194"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu2th",
+                "end": 23,
+                "expanded_url": "http://t.me/ERCesu2th",
+                "start": 0,
+                "url": "https://t.co/NDLFAoTqUu"
+              }
+            ]
+          }
+        },
+        "id": "1943276379451330563",
+        "is_identity_verified": false,
+        "location": "第十八层地狱",
+        "most_recent_tweet_id": "2123417915378528725",
+        "name": "Mizuki.启明星璇🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2106649851622731877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943276379451330563/1795003867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120355831099392000/JZ_rnGko_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 624,
+          "following_count": 515,
+          "like_count": 464,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 267
+        },
+        "url": "https://t.co/NDLFAoTqUu",
+        "username": "MingQiSJDY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

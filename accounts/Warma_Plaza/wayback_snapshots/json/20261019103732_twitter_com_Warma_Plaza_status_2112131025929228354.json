@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2112118206248980617",
+    "created_at": "2026-10-19T10:37:32.000Z",
+    "display_text_range": [
+      8,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:37:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112131025929228354"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2094662894533390336",
+          "start": 0,
+          "username": "o0fb6v"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112131025929228354",
+    "in_reply_to_user_id": "2094662894533390336",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112118206248980617",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@o0fb6v ⊂[┐'_'┌]⊃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2112118206248980617",
+        "created_at": "2026-10-19T10:37:32.000Z",
+        "display_text_range": [
+          8,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112131025929228354"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2094662894533390336",
+              "start": 0,
+              "username": "o0fb6v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112131025929228354",
+        "in_reply_to_user_id": "2094662894533390336",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112118206248980617",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@o0fb6v ⊂[┐'_'┌]⊃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094662894533390336",
+        "conversation_id": "2112118206248980617",
+        "created_at": "2026-10-19T09:46:36.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:46:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112118206248980617"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112118206248980617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我在B站上最喜欢看的三个键政up主，一个是胡律师，另一个是浙江农村出来的机长，还有一个是平原公子,你们又喜欢看什么up主？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2112131025929228354",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5531,
+          "following_count": 7500,
+          "like_count": 680,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14164
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T05:45:39.000Z",
+        "description": "",
+        "id": "2094662894533390336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112128307374469443",
+        "name": "倭➗，神友，目田，反贼，网左不图能行吗",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107765087088070656/UHmk4dH1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 28,
+          "like_count": 54,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "o0fb6v",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

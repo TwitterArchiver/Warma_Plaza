@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2113545963935584643",
+    "created_at": "2026-10-23T12:20:36.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T13:20:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113606514267091167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113606514267091167",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113545963935584643",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele (っ╥╯﹏╰╥c)"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 129458,
+        "height": 556,
+        "media_key": "13_2113467971758968832",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113467971758968832/img/zYzZBPb2grMIiJeO.jpg",
+        "public_metrics": {
+          "view_count": 98864
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113467971758968832/vid/avc1/320x472/FpHADR9GOp5-QbE8.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113467971758968832/vid/avc1/376x556/qOjS_fZP3nOj-6of.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113467971758968832/pl/Xuq-I9_Sk2e3eFRm.m3u8?v=485"
+          }
+        ],
+        "width": 376
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2113545963935584643",
+        "created_at": "2026-10-23T12:20:36.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:20:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113606514267091167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113606514267091167",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113545963935584643",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele (っ╥╯﹏╰╥c)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113467971758968832"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2113545963935584643",
+        "created_at": "2026-10-23T08:20:00.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113545963935584643"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ofxRAxTloU",
+              "end": 112,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2113545963935584643/video/1",
+              "media_key": "13_2113467971758968832",
+              "start": 89,
+              "url": "https://t.co/ofxRAxTloU"
+            },
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 136,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2066873427047395651",
+              "start": 113,
+              "url": "https://t.co/kSaTFvKRzh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113545963935584643",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113467971758968832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "峰哥称马驹桥视频不敢发：“发完我会被拘留”\n\n10月21日，B站UP主“峰哥亡命天涯”在直播中称，自己前往北京马驹桥体验日结工作并拍摄了视频，但不准备公开：“发完我会被拘留。”\n\n谈及拍摄内容，他提到没有相应资质的临时工从事危险工作的风险，质疑发生事故后“谁来保障你的安全呢”，并说：“没有人知道你叫什么名字”“没有人知道你有没有社保”。\n\n峰哥还表示：“如果是发生在深圳，我都敢发出来。”但发生在北京，“我觉得还是多多少少有点觉悟吧”。\n\n面对粉丝催促他继续拍底层生活，他用孙悟空大闹天宫后被压五百年作比喻，最后说：“拍点美好生活比啥都强。”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 203,
+          "impression_count": 197004,
+          "like_count": 898,
+          "quote_count": 1,
+          "reply_count": 71,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2066873427047395651",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "峰哥称马驹桥视频不敢发：“发完我会被拘留”\n\n10月21日，B站UP主“峰哥亡命天涯”在直播中称，自己前往北京马驹桥体验日结工作并拍摄了视频，但不准备公开：“发完我会被拘留。” https://t.co/ofxRAxTloU https://t.co/kSaTFvKRzh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2113606514267091167",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5537,
+          "following_count": 7500,
+          "like_count": 681,
+          "listed_count": 7,
+          "media_count": 592,
+          "tweet_count": 14405
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2113606362152477126",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2092920054601990188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272319,
+          "following_count": 1084,
+          "like_count": 10635,
+          "listed_count": 8929,
+          "media_count": 55642,
+          "tweet_count": 63026
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

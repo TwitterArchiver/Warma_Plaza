@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2127388794349650002",
+    "created_at": "2026-11-30T13:06:41.000Z",
+    "display_text_range": [
+      9,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:06:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127388851098522103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1557950900190056448",
+          "start": 0,
+          "username": "Lmyh111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127388851098522103",
+    "in_reply_to_user_id": "1557950900190056448",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127388794349650002",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lmyh111 (˚ ˃̣̣̥⌓˂̣̣̥ )"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7033,
+        "height": 1280,
+        "media_key": "13_2127388760287657984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127388760287657984/img/lLTePmbj4h9TnjDY.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127388760287657984/vid/avc1/320x568/CN9OoDkpr_qwMJz4.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127388760287657984/vid/avc1/480x852/t1dlGGK0F9x49fjv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127388760287657984/vid/avc1/720x1280/yLSuJBRpp7DE-lS1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127388760287657984/pl/SwUSXcT8Wqn_cQrB.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2127388794349650002",
+        "created_at": "2026-11-30T13:06:41.000Z",
+        "display_text_range": [
+          9,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:06:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127388851098522103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1557950900190056448",
+              "start": 0,
+              "username": "Lmyh111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127388851098522103",
+        "in_reply_to_user_id": "1557950900190056448",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127388794349650002",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lmyh111 (˚ ˃̣̣̥⌓˂̣̣̥ )"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127388760287657984"
+          ]
+        },
+        "author_id": "1557950900190056448",
+        "conversation_id": "2127388794349650002",
+        "created_at": "2026-11-30T13:06:28.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:06:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127388794349650002"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ckEYireMvv",
+              "end": 23,
+              "expanded_url": "https://x.com/Lmyh111/status/2127388794349650002/video/1",
+              "media_key": "13_2127388760287657984",
+              "start": 0,
+              "url": "https://t.co/ckEYireMvv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127388794349650002",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2127388760287657984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ckEYireMvv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2127388851098522103",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5549,
+          "following_count": 7501,
+          "like_count": 684,
+          "listed_count": 6,
+          "media_count": 601,
+          "tweet_count": 16012
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-12T04:43:41.000Z",
+        "description": "兄弟别回头，我是紫色心情",
+        "id": "1557950900190056448",
+        "is_identity_verified": false,
+        "location": "不急国王",
+        "most_recent_tweet_id": "2127388794349650002",
+        "name": "紫色心情",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557950900190056448/1701481352",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1730764347239280640/z8vl06Ky_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14441,
+          "following_count": 49,
+          "like_count": 248,
+          "listed_count": 64,
+          "media_count": 347,
+          "tweet_count": 633
+        },
+        "url": "",
+        "username": "Lmyh111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2118348912084087289",
+    "created_at": "2026-11-06T07:31:51.000Z",
+    "display_text_range": [
+      16,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T08:31:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118607277662036137"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1464319347736911877",
+          "start": 0,
+          "username": "sugihara_tatuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118607277662036137",
+    "in_reply_to_user_id": "1464319347736911877",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118348912084087289",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sugihara_tatuo (˚ ˃̣̣̥⌓˂̣̣̥ )"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1617,
+        "media_key": "3_2118348896678367232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXjGRja0AAd00G.jpg",
+        "width": 1361
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2118348912084087289",
+        "created_at": "2026-11-06T07:31:51.000Z",
+        "display_text_range": [
+          16,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T08:31:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118607277662036137"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1464319347736911877",
+              "start": 0,
+              "username": "sugihara_tatuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118607277662036137",
+        "in_reply_to_user_id": "1464319347736911877",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118348912084087289",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sugihara_tatuo (˚ ˃̣̣̥⌓˂̣̣̥ )"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118348896678367232"
+          ]
+        },
+        "author_id": "1464319347736911877",
+        "conversation_id": "2118348912084087289",
+        "created_at": "2026-11-05T14:25:12.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:25:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118348912084087289"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7sYg1q9lJ6",
+              "end": 43,
+              "expanded_url": "https://x.com/sugihara_tatuo/status/2118348912084087289/photo/1",
+              "media_key": "3_2118348896678367232",
+              "start": 20,
+              "url": "https://t.co/7sYg1q9lJ6"
+            },
+            {
+              "display_url": "x.com/xumouren_yt/st…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/xumouren_yt/status/2118003094755934539",
+              "start": 44,
+              "url": "https://t.co/kS9ib7dPbT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118348912084087289",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118348896678367232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 145,
+          "impression_count": 71232,
+          "like_count": 1201,
+          "quote_count": 7,
+          "reply_count": 51,
+          "retweet_count": 78
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118003094755934539",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "而今华川粉终于达到前无古人之境界矣😅😅 https://t.co/7sYg1q9lJ6 https://t.co/kS9ib7dPbT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2118607277662036137",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5563,
+          "following_count": 7500,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 595,
+          "tweet_count": 15065
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-26T19:45:30.000Z",
+        "description": "斃れずば止まじ。邪惡目田狗 退步保守逼 有神論渣滓 無恥死川黑 非支黑。President of @enchenia。AI不使用❌。\n語言：漢/英/日/阿/西/波/拉。\n歷史架空作品「子夜之后」https://t.co/uE3gW318D2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 49,
+                "username": "enchenia"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "twitter.com/sugihara_tatuo…",
+                "end": 120,
+                "expanded_url": "https://twitter.com/sugihara_tatuo/status/1604130969434279936?s=19",
+                "start": 97,
+                "url": "https://t.co/uE3gW318D2"
+              }
+            ]
+          }
+        },
+        "id": "1464319347736911877",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118369041543053317",
+        "name": "杉原 辰雄 ☭⃠🌸⛩️🇺🇦 （不定期退隱）",
+        "pinned_tweet_id": "1604130969434279936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1464319347736911877/1756040942",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045448471986180097/uMpwJ8KP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6296,
+          "following_count": 767,
+          "like_count": 167228,
+          "listed_count": 35,
+          "media_count": 2004,
+          "tweet_count": 18392
+        },
+        "url": "",
+        "username": "sugihara_tatuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

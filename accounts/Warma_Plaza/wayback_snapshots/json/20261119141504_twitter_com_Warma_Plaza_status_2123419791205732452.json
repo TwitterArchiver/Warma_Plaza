@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2123400755814236577",
+    "created_at": "2026-11-19T14:15:04.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:15:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123419791205732452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108219539226079232",
+          "start": 0,
+          "username": "SATSUKI0143"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123419791205732452",
+    "in_reply_to_user_id": "2108219539226079232",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123400755814236577",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SATSUKI0143 (╯﹏╰）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2123400755814236577",
+        "created_at": "2026-11-19T14:15:04.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:15:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123419791205732452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108219539226079232",
+              "start": 0,
+              "username": "SATSUKI0143"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123419791205732452",
+        "in_reply_to_user_id": "2108219539226079232",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123400755814236577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SATSUKI0143 (╯﹏╰）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108219539226079232",
+        "conversation_id": "2123400755814236577",
+        "created_at": "2026-11-19T12:59:25.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:59:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123400755814236577"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123400755814236577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 871,
+          "like_count": 23,
+          "quote_count": 3,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我...可能要离开大家了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2123419791205732452",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 7495,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 597,
+          "tweet_count": 15473
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T15:39:36.000Z",
+        "description": "14，mtf，中度抑郁，已炸柜，🏠暴党。hrt：2026.11.8，断糖日：2026.11.17。主要与跨互fo～欢迎福建（附近的省也可以）的姐妹来面基。",
+        "id": "2108219539226079232",
+        "is_identity_verified": false,
+        "location": "福建福州",
+        "most_recent_tweet_id": "2123401551897305532",
+        "name": "SATSUKI 🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2120180092353839543",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108219539226079232/1794371553",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120731899190816768/odIi2Jan_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239,
+          "following_count": 165,
+          "like_count": 1356,
+          "listed_count": 2,
+          "media_count": 20,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "SATSUKI0143",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

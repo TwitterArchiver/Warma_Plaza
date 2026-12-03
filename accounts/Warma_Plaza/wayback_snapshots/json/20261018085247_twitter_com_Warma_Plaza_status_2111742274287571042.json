@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2111711032053772340",
+    "created_at": "2026-10-18T08:52:47.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T09:52:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111742274287571042"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2087271762165915648",
+          "start": 0,
+          "username": "LeNai_tuzhi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111742274287571042",
+    "in_reply_to_user_id": "2087271762165915648",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111711032053772340",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LeNai_tuzhi (*꒦ິ⌓꒦ີ)"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20803,
+        "height": 850,
+        "media_key": "13_2111710991054483457",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111710991054483457/img/Q2JHPR3SmNnCo6ft.jpg",
+        "public_metrics": {
+          "view_count": 103
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111710991054483457/vid/avc1/320x376/3PZ60LMidRpYPwme.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111710991054483457/vid/avc1/480x566/vCOTE_MFdDDWK5Qw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111710991054483457/vid/avc1/720x850/b7EodzC4A5MVKQxe.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111710991054483457/pl/BncwUQcft4YGtPa4.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2111711032053772340",
+        "created_at": "2026-10-18T08:52:47.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T09:52:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111742274287571042"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2087271762165915648",
+              "start": 0,
+              "username": "LeNai_tuzhi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111742274287571042",
+        "in_reply_to_user_id": "2087271762165915648",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111711032053772340",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeNai_tuzhi (*꒦ິ⌓꒦ີ)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111710991054483457"
+          ]
+        },
+        "author_id": "2087271762165915648",
+        "conversation_id": "2111711032053772340",
+        "created_at": "2026-10-18T06:48:38.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:48:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111711032053772340"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y5UhFfLUIs",
+              "end": 31,
+              "expanded_url": "https://x.com/LeNai_tuzhi/status/2111711032053772340/video/1",
+              "media_key": "13_2111710991054483457",
+              "start": 8,
+              "url": "https://t.co/Y5UhFfLUIs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111711032053772340",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2111710991054483457"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 249,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你只是想他了😭 https://t.co/Y5UhFfLUIs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2111742274287571042",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5524,
+          "following_count": 7501,
+          "like_count": 680,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14041
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-11T20:18:53.000Z",
+        "description": "今日高呼关东军🎌，只因支畜🇨🇳又重来",
+        "id": "2087271762165915648",
+        "is_identity_verified": false,
+        "location": "汪精衛國民政府",
+        "most_recent_tweet_id": "2111715885719097383",
+        "name": "乐奈",
+        "pinned_tweet_id": "2111189024702640447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087271762165915648/1792185515",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111023814490411008/pq8FA-Ju_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 657,
+          "following_count": 74,
+          "like_count": 18,
+          "listed_count": 4,
+          "media_count": 739,
+          "tweet_count": 1607
+        },
+        "url": "",
+        "username": "LeNai_tuzhi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

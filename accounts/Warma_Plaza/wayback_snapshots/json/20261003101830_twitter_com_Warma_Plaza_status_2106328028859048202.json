@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2106162106873860606",
+    "created_at": "2026-10-03T10:18:30.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T11:18:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106328028859048202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1813851508716580864",
+          "start": 0,
+          "username": "MeitanteaSea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106328028859048202",
+    "in_reply_to_user_id": "1813851508716580864",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106162106873860606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MeitanteaSea +_+"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 88026,
+        "height": 1920,
+        "media_key": "13_2106162009977049088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106162009977049088/img/gdEwaLZ1UZWoBpMv.jpg",
+        "public_metrics": {
+          "view_count": 1075
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106162009977049088/vid/avc1/720x1280/oNoUNI_euZJkmfy8.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106162009977049088/vid/avc1/1080x1920/bpgoulhXl6AaRban.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106162009977049088/vid/avc1/320x568/cBLIlu6dGF9wrn0k.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106162009977049088/pl/vVWy80kVhrFAxr8h.m3u8?v=bf4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106162009977049088/vid/avc1/480x852/Br1T0ECj4TrTHs0G.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2106162106873860606",
+        "created_at": "2026-10-03T10:18:30.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:18:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106328028859048202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1813851508716580864",
+              "start": 0,
+              "username": "MeitanteaSea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106328028859048202",
+        "in_reply_to_user_id": "1813851508716580864",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106162106873860606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MeitanteaSea +_+"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106162009977049088"
+          ]
+        },
+        "author_id": "1813851508716580864",
+        "conversation_id": "2106162106873860606",
+        "created_at": "2026-10-02T23:19:11.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T00:19:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106162106873860606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7iq7RfgKG",
+              "end": 132,
+              "expanded_url": "https://x.com/MeitanteaSea/status/2106162106873860606/video/1",
+              "media_key": "13_2106162009977049088",
+              "start": 109,
+              "url": "https://t.co/o7iq7RfgKG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106162106873860606",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106162009977049088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "国庆节这天，全球地标建筑集体“加班”。\n\n越南胡志明市西贡河边的地标大楼，第一次为中国国庆点亮了“中国红”，还顺带播了条中越建交76周年的视频。注意，是“首次”——越南最大城市的历史第一次，专门为隔壁邻居的生日亮灯。\n\n阿联酋迪拜更狠。828米的世界第一高楼哈利法塔，直接披上五星红旗的图案，还播放了中国主题宣传片，现场游客举着手机咔咔拍。有网友算了一笔账：哈利法塔的灯光秀每分钟烧掉200万，但对中国——免费。这排面，中东老铁是懂的。\n\n阿塞拜疆巴库也没闲着，地标建筑同步亮红。伊朗德黑兰的自由塔也来凑了个热闹，点亮五星红旗庆祝中国国庆。\n\n怎么说呢，平时这些地标是城市的名片，国庆这天全变成了中国的“朋友圈背景图”。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2793,
+          "like_count": 45,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "国庆节这天，全球地标建筑集体“加班”。\n\n越南胡志明市西贡河边的地标大楼，第一次为中国国庆点亮了“中国红”，还顺带播了条中越建交76周年的视频。注意，是“首次”——越南最大城市的历史第一次，专门为隔壁邻居的生日亮灯。 https://t.co/o7iq7RfgKG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2106328028859048202",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5482,
+          "following_count": 7500,
+          "like_count": 678,
+          "listed_count": 7,
+          "media_count": 587,
+          "tweet_count": 13525
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-18T08:21:26.000Z",
+        "description": "种花家兔探长（网络搬运工）\n禁毒、抗日、统一缺一不可\nAnti-drug, anti-Japanese resistance, and reunification are all indispensable — none can be lacking.",
+        "id": "1813851508716580864",
+        "is_identity_verified": true,
+        "location": "每日活跃，期待互动",
+        "most_recent_tweet_id": "2106260523600031748",
+        "name": "曉風殘月（FO🇨🇳）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813851508716580864/1721291591",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1813854462089502720/G_f3pTBj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12516,
+          "following_count": 7330,
+          "like_count": 169828,
+          "listed_count": 35,
+          "media_count": 3895,
+          "tweet_count": 12438
+        },
+        "url": "",
+        "username": "MeitanteaSea",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

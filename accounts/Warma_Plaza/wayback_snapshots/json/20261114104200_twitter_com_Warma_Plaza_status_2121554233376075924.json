@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2121523401898729734",
+    "created_at": "2026-11-14T10:42:00.000Z",
+    "display_text_range": [
+      45,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T11:42:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121554233376075924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2106732222975995904",
+          "start": 0,
+          "username": "bdx_Alpha"
+        },
+        {
+          "end": 24,
+          "id": "1689961318483431425",
+          "start": 11,
+          "username": "Temps_Isokai"
+        },
+        {
+          "end": 31,
+          "id": "2095861528591515648",
+          "start": 25,
+          "username": "1ckum"
+        },
+        {
+          "end": 44,
+          "id": "2057345121834946560",
+          "start": 32,
+          "username": "maybe_fuckU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121554233376075924",
+    "in_reply_to_user_id": "2106732222975995904",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121523401898729734",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bdx_Alpha @Temps_Isokai @1ckum @maybe_fuckU (^з^)-☆"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121523385209696256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEqR04bsAA_mmi.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2121523401898729734",
+        "created_at": "2026-11-14T10:42:00.000Z",
+        "display_text_range": [
+          45,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T11:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121554233376075924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2106732222975995904",
+              "start": 0,
+              "username": "bdx_Alpha"
+            },
+            {
+              "end": 24,
+              "id": "1689961318483431425",
+              "start": 11,
+              "username": "Temps_Isokai"
+            },
+            {
+              "end": 31,
+              "id": "2095861528591515648",
+              "start": 25,
+              "username": "1ckum"
+            },
+            {
+              "end": 44,
+              "id": "2057345121834946560",
+              "start": 32,
+              "username": "maybe_fuckU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121554233376075924",
+        "in_reply_to_user_id": "2106732222975995904",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121523401898729734",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bdx_Alpha @Temps_Isokai @1ckum @maybe_fuckU (^з^)-☆"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121523385209696256"
+          ]
+        },
+        "author_id": "2106732222975995904",
+        "conversation_id": "2121523401898729734",
+        "created_at": "2026-11-14T08:39:29.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:39:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121523401898729734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 28,
+              "id": "1689961318483431425",
+              "start": 15,
+              "username": "Temps_Isokai"
+            },
+            {
+              "end": 37,
+              "id": "2095861528591515648",
+              "start": 31,
+              "username": "1ckum"
+            },
+            {
+              "end": 52,
+              "id": "2057345121834946560",
+              "start": 40,
+              "username": "maybe_fuckU"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Free X (Twitter) circle generator. See the people you talk with most, who replies back and who your biggest fan is, drawn as a picture to share. No login.",
+              "display_url": "wishkit.io/x-circle",
+              "end": 84,
+              "expanded_url": "https://www.wishkit.io/x-circle",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 61,
+              "status": 200,
+              "title": "X Circle Generator: See Who You Talk With Most on X | WishKit",
+              "unwound_url": "https://www.wishkit.io/x-circle",
+              "url": "https://t.co/sS9OaFz7Aq"
+            },
+            {
+              "display_url": "pic.x.com/ddlyncnW8i",
+              "end": 108,
+              "expanded_url": "https://x.com/bdx_Alpha/status/2121523401898729734/photo/1",
+              "media_key": "3_2121523385209696256",
+              "start": 85,
+              "url": "https://t.co/ddlyncnW8i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121523401898729734",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121523385209696256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 254,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "捏嘿～\n\n我最常聊的人：\n🥇 @Temps_Isokai\n🥈 @1ckum\n🥉 @maybe_fuckU\n\n来生成你的： https://t.co/sS9OaFz7Aq https://t.co/ddlyncnW8i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2121554233376075924",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5558,
+          "following_count": 7499,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 596,
+          "tweet_count": 15247
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T13:04:38.000Z",
+        "description": "中国人🇨🇳/大三学生/准船员/INTP/非二元/友跨🏳️‍⚧️🏳️‍🌈/OC恋\n生产日期：2006.5.6\n喜欢：二游、术力口、长跑、AI画画、旅游\n梦想环游世界\nCN/EN/JP\n友好交流万岁🥰！！（对极端的人除外😡👊）",
+        "id": "2106732222975995904",
+        "is_identity_verified": false,
+        "location": "长江口",
+        "most_recent_tweet_id": "2121543660437405937",
+        "name": "破修船的北斗星-天枢🇨🇳🌏🛳",
+        "pinned_tweet_id": "2121263393810375116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106732222975995904/1794241053",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119451882188111872/Ref0za0d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 252,
+          "like_count": 1778,
+          "listed_count": 1,
+          "media_count": 173,
+          "tweet_count": 1490
+        },
+        "url": "",
+        "username": "bdx_Alpha",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T11:26:12.000Z",
+        "description": "大正９７年/男/不od不嗑藥/戒酒中/友跨🏳️‍⚧️/想當男娘/反戰🕊️/調教ChatGPT生圖中\n歡迎DM我來騷擾喵！⬇️請對我匿名提問！\n⛩️(日本語を勉強してゐる)\n🎴花札は好きだよー",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/isokai/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/isokai/pub",
+                "start": 0,
+                "url": "https://t.co/z2kZSAsdvK"
+              }
+            ]
+          }
+        },
+        "id": "1689961318483431425",
+        "is_identity_verified": false,
+        "location": "幻想郷　博麗神社",
+        "most_recent_tweet_id": "2121535123980255612",
+        "name": "磯海醬！！「🇨🇳🇯🇵🤗」",
+        "pinned_tweet_id": "2115397358506979556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689961318483431425/1794247715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112743543597101056/HWzAteL9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 908,
+          "following_count": 840,
+          "like_count": 3673,
+          "listed_count": 0,
+          "media_count": 309,
+          "tweet_count": 1911
+        },
+        "url": "https://t.co/z2kZSAsdvK",
+        "username": "Temps_Isokai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-04T13:11:28.000Z",
+        "description": "呃，玩蔚蓝档案的\n上学的\n在河北的\n24小时待机（或许？）\n为什么我天天都有早八！\n是迈亚控！",
+        "id": "2095861528591515648",
+        "is_identity_verified": false,
+        "location": "苏维埃社会主义共和国联盟",
+        "most_recent_tweet_id": "2121533232638468127",
+        "name": "北部的风好冷",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095861528591515648/1788616808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116687017631518720/iaWtQoIq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 101,
+          "like_count": 2663,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 1385
+        },
+        "url": "",
+        "username": "1ckum",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T06:18:04.000Z",
+        "description": "My fans club⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2109840693258764436/1RruO03aAm",
+                "start": 0,
+                "url": "https://t.co/ltWDNASPw0"
+              }
+            ]
+          }
+        },
+        "id": "2057345121834946560",
+        "is_identity_verified": false,
+        "location": "Brisbane,Australia",
+        "most_recent_tweet_id": "2121554218632819147",
+        "name": "王梦圆🏳️‍🌈🏳️‍⚧️🇦🇺🇺🇸",
+        "pinned_tweet_id": "2117183982236582227",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057345121834946560/1790997205",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118360582378102784/q_OZvR2t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 830,
+          "following_count": 526,
+          "like_count": 698,
+          "listed_count": 3,
+          "media_count": 184,
+          "tweet_count": 1441
+        },
+        "url": "https://t.co/ltWDNASPw0",
+        "username": "maybe_fuckU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

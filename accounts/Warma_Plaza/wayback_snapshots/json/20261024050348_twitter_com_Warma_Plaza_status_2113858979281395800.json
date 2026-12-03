@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2113527769691034016",
+    "created_at": "2026-10-24T05:03:48.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T06:03:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113858979281395800"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "4313176880",
+          "start": 0,
+          "username": "fake_fuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113858979281395800",
+    "in_reply_to_user_id": "4313176880",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113527769691034016",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fake_fuji ༼つ◕_◕༽つ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2532,
+        "media_key": "3_2113527734882406400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTCRuSaEAADsKy.jpg",
+        "width": 4083
+      },
+      {
+        "height": 912,
+        "media_key": "3_2113527749646434304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTCSlSbQAA2RhD.jpg",
+        "width": 1080
+      },
+      {
+        "height": 465,
+        "media_key": "3_2113527756076318723",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTCS9PbgAMT1jF.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2113527762141265920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTCTT1bQAAVqNc.jpg",
+        "width": 1706
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2113527769691034016",
+        "created_at": "2026-10-24T05:03:48.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T06:03:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113858979281395800"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "4313176880",
+              "start": 0,
+              "username": "fake_fuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113858979281395800",
+        "in_reply_to_user_id": "4313176880",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113527769691034016",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fake_fuji ༼つ◕_◕༽つ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113527734882406400",
+            "3_2113527749646434304",
+            "3_2113527756076318723",
+            "3_2113527762141265920"
+          ]
+        },
+        "author_id": "4313176880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113527769691034016",
+        "created_at": "2026-10-23T07:07:42.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T08:07:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113527769691034016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LFHkjb4V6i",
+              "end": 187,
+              "expanded_url": "https://x.com/fake_fuji/status/2113527769691034016/photo/1",
+              "media_key": "3_2113527734882406400",
+              "start": 164,
+              "url": "https://t.co/LFHkjb4V6i"
+            },
+            {
+              "display_url": "pic.x.com/LFHkjb4V6i",
+              "end": 187,
+              "expanded_url": "https://x.com/fake_fuji/status/2113527769691034016/photo/1",
+              "media_key": "3_2113527749646434304",
+              "start": 164,
+              "url": "https://t.co/LFHkjb4V6i"
+            },
+            {
+              "display_url": "pic.x.com/LFHkjb4V6i",
+              "end": 187,
+              "expanded_url": "https://x.com/fake_fuji/status/2113527769691034016/photo/1",
+              "media_key": "3_2113527756076318723",
+              "start": 164,
+              "url": "https://t.co/LFHkjb4V6i"
+            },
+            {
+              "display_url": "pic.x.com/LFHkjb4V6i",
+              "end": 187,
+              "expanded_url": "https://x.com/fake_fuji/status/2113527769691034016/photo/1",
+              "media_key": "3_2113527762141265920",
+              "start": 164,
+              "url": "https://t.co/LFHkjb4V6i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113527769691034016",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113527734882406400"
+          },
+          {
+            "media_key": "3_2113527749646434304"
+          },
+          {
+            "media_key": "3_2113527756076318723"
+          },
+          {
+            "media_key": "3_2113527762141265920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "sg.starryblu.com/x/1lgbwET3",
+                "end": 288,
+                "expanded_url": "http://sg.starryblu.com/x/1lgbwET3",
+                "start": 265,
+                "url": "https://t.co/FcuYyZGkVe"
+              }
+            ]
+          },
+          "text": "今天给大家推荐一下Starryblu的银行卡\n\n很多中国大陆地区的朋友会苦于订阅AI时受限，甚至香港银行卡订阅部分AI会员时被拒绝，这时候一个新加坡账户就显得尤为重要\n\nStarryblu由新加坡公司 Wotransfer PTE. LTD. 开发，老东家是大名鼎鼎的熊猫速汇（Panda Remit），值得信赖\n\n注册所需：\n\n无需亲自跑去新加坡，手机安装好app，中国大陆居民身份证、中国大陆护照。可以使用+86电话号码，无需地址证明，但需填写在中国境内的地址，审核的过程很快速的，材料齐全就可以通过\n\n星野藤的专属注册通道：https://t.co/FcuYyZGkVe\n星野藤的专属邀请码：MHQK07V\n\n新用户通过邀请码或邀请链接注册可以额外获得50新币消费券，总共60新币消费券，；注册之后可以排队预约等待虚拟卡；如果不愿意排队，可以告诉我注册id，后台加白之后可以加速升级会员，虚拟卡实体卡一起开通\n\n入金方式：推荐使用香港的银行账户入金，秒到账、零手续费，其他免手续费地区：新加坡、美国、加拿大、澳洲、德国，也可以通过wise ifast N26 neverless等方式免费充值\n\nStarryblu app 可以在国内扫码支付，日常购物很方便的（见图一、图二），扣费方式以新加坡元（SGD），汇率很喜人\n\n注册成功后可以申请Starryblu的虚拟银行卡（卡组织为Master Card），订阅GPT没有障碍（图三，我订阅的gpt go）不过当前银行卡申请人数很多，排队时间较长，没有申到卡的朋友请耐心等待\n\n虚拟卡申请成功后，可以申请实体卡片，无需国外中转地址，邮递送货到家，卡面也很精致可爱（图四）。高级会员可以申请星球卡也很漂亮（见评论区）"
+        },
+        "paid_partnership": true,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 5469,
+          "like_count": 57,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "今天给大家推荐一下Starryblu的银行卡\n\n很多中国大陆地区的朋友会苦于订阅AI时受限，甚至香港银行卡订阅部分AI会员时被拒绝，这时候一个新加坡账户就显得尤为重要\n\nStarryblu由新加坡公司 Wotransfer PTE. LTD. 开发，老东家是大名鼎鼎的熊猫速汇（Panda Remit），值得信赖\n\n注册所需： https://t.co/LFHkjb4V6i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2113858979281395800",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5538,
+          "following_count": 7497,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 592,
+          "tweet_count": 14453
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@hoshino_fuji | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 116,
+                "start": 103,
+                "username": "hoshino_fuji"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2113857332556022238",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5504,
+          "following_count": 1233,
+          "like_count": 3451,
+          "listed_count": 4,
+          "media_count": 562,
+          "tweet_count": 2037
+        },
+        "url": "",
+        "username": "fake_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

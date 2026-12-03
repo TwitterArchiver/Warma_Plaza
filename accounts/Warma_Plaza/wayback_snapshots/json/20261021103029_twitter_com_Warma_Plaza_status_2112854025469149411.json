@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2112540323473932781",
+    "created_at": "2026-10-21T10:30:29.000Z",
+    "display_text_range": [
+      24,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T11:30:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112854025469149411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1790448736629301248",
+          "start": 0,
+          "username": "xijinping_bot"
+        },
+        {
+          "end": 23,
+          "id": "1693387935381430272",
+          "start": 15,
+          "username": "Valbe_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112854025469149411",
+    "in_reply_to_user_id": "1790448736629301248",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112540323473932781",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xijinping_bot @Valbe_1 (ʃƪ ˘ ³˘)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2112540323473932781",
+        "created_at": "2026-10-21T10:30:29.000Z",
+        "display_text_range": [
+          24,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:30:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112854025469149411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1790448736629301248",
+              "start": 0,
+              "username": "xijinping_bot"
+            },
+            {
+              "end": 23,
+              "id": "1693387935381430272",
+              "start": 15,
+              "username": "Valbe_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112854025469149411",
+        "in_reply_to_user_id": "1790448736629301248",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112540323473932781",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xijinping_bot @Valbe_1 (ʃƪ ˘ ³˘)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1790448736629301248",
+        "conversation_id": "2112540323473932781",
+        "created_at": "2026-10-20T13:43:56.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:43:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112540323473932781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1693387935381430272",
+              "start": 14,
+              "username": "Valbe_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112540323473932781",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 773,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我宣布我找到了一个好朋友🥰\n@Valbe_1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2112854025469149411",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5529,
+          "following_count": 7500,
+          "like_count": 681,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14270
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T18:27:07.000Z",
+        "description": "风味马列毛/不能质疑不是真理/平反陈独秀/关注我的好人都会回关\n本账由亲爱的猫在雷@Pomb0ring 运营",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 41,
+                "username": "Pomb0ring"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deerjisiquanjia.com",
+                "end": 23,
+                "expanded_url": "http://deerjisiquanjia.com",
+                "start": 0,
+                "url": "https://t.co/ZQF7vW5rWC"
+              }
+            ]
+          }
+        },
+        "id": "1790448736629301248",
+        "is_identity_verified": false,
+        "location": "水晶棺旁",
+        "most_recent_tweet_id": "2112853510626894022",
+        "name": "叶知秋☭🚩—斯大林研究院长—王橹杰给油炸董存瑞淋上白色酱汁",
+        "pinned_tweet_id": "2112530564842455544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790448736629301248/1785710119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111528515262631936/G9oIXYIY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2358,
+          "following_count": 1753,
+          "like_count": 33481,
+          "listed_count": 15,
+          "media_count": 1409,
+          "tweet_count": 27368
+        },
+        "url": "https://t.co/ZQF7vW5rWC",
+        "username": "xijinping_bot",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-20T22:22:19.000Z",
+        "description": "fumo fumo",
+        "id": "1693387935381430272",
+        "is_identity_verified": false,
+        "location": "Casa do Caralho ",
+        "most_recent_tweet_id": "2112853018047557801",
+        "name": "Erbe 🇧🇷",
+        "pinned_tweet_id": "2002564527859380393",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1693387935381430272/1741663347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074556707611525120/Zmeyr7Xw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 77,
+          "like_count": 53672,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 11835
+        },
+        "url": "",
+        "username": "Valbe_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

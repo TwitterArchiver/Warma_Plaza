@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2111358762812665889",
+    "created_at": "2026-10-18T04:17:48.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:17:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111673072319340615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2013291448838610944",
+          "start": 0,
+          "username": "yyqx52000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111673072319340615",
+    "in_reply_to_user_id": "2013291448838610944",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111358762812665889",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yyqx52000 (｡í ˰ ì｡)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2111358762812665889",
+        "created_at": "2026-10-18T04:17:48.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:17:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111673072319340615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2013291448838610944",
+              "start": 0,
+              "username": "yyqx52000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111673072319340615",
+        "in_reply_to_user_id": "2013291448838610944",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111358762812665889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yyqx52000 (｡í ˰ ì｡)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013291448838610944",
+        "conversation_id": "2111358762812665889",
+        "created_at": "2026-10-17T07:28:50.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:28:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111358762812665889"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111358762812665889",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 20986,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 29,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我一个金🐖是我妈之前的学生，他没认出我来，小时候还抱过我，但我认得他。前几天刚上过他的床，今天我妈给我看照片，我一眼就锁定了这位，问了我妈才知道，他就是小时候抱过我的人之一"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2111673072319340615",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5522,
+          "following_count": 7499,
+          "like_count": 680,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14008
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T16:44:29.000Z",
+        "description": "runasama忠实粉丝，做梦都想和大小姐百合的人，身处山东偏远山区潍坊市🥺",
+        "id": "2013291448838610944",
+        "is_identity_verified": false,
+        "location": "🚪78     与¥无关，取吉利数字，陌生人不要，熟人不用",
+        "most_recent_tweet_id": "2111542128296005943",
+        "name": "一只普普通通的♠️伪娘千香🇨🇳❤️🇯🇵",
+        "pinned_tweet_id": "2105471915649569199",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013291448838610944/1771145675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106057243791851520/85GInRT-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2852,
+          "following_count": 112,
+          "like_count": 656,
+          "listed_count": 7,
+          "media_count": 117,
+          "tweet_count": 1696
+        },
+        "url": "",
+        "username": "yyqx52000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

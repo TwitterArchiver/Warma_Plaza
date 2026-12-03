@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2123294928331780130",
+    "created_at": "2026-11-19T13:19:32.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:19:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123405818745979170"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1500376823217094656",
+          "start": 0,
+          "username": "zhangmingran3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123405818745979170",
+    "in_reply_to_user_id": "1500376823217094656",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123294928331780130",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhangmingran3 (°_°)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2123294928331780130",
+        "created_at": "2026-11-19T13:19:32.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:19:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123405818745979170"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1500376823217094656",
+              "start": 0,
+              "username": "zhangmingran3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123405818745979170",
+        "in_reply_to_user_id": "1500376823217094656",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123294928331780130",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhangmingran3 (°_°)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1500376823217094656",
+        "conversation_id": "2123294928331780130",
+        "created_at": "2026-11-19T05:58:54.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:58:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123294928331780130"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123294928331780130",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 4618,
+          "like_count": 65,
+          "quote_count": 0,
+          "reply_count": 32,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "一边是深圳APEC会议宴请天下宾客，一边是失业人群塞满麦当劳，好割裂啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！青天白云，橙光满满~ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 70,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2123405818745979170",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 7493,
+          "like_count": 683,
+          "listed_count": 7,
+          "media_count": 597,
+          "tweet_count": 15466
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-06T07:45:00.000Z",
+        "description": "前500强项目经理｜现深圳英语教培人\nX运营｜生活复盘｜ 独立思考\n有热点追热点，没热点写自己的东西",
+        "id": "1500376823217094656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123405771748921358",
+        "name": "Edmund 30岁退休",
+        "pinned_tweet_id": "2123015298974728567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1500376823217094656/1791290127",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106583783369748480/Q6z2kE86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7684,
+          "following_count": 5275,
+          "like_count": 63564,
+          "listed_count": 7,
+          "media_count": 295,
+          "tweet_count": 27308
+        },
+        "url": "",
+        "username": "zhangmingran3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

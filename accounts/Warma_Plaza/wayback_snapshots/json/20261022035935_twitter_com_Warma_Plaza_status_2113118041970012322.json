@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1628965541057642496",
+    "conversation_id": "2113112592814363018",
+    "created_at": "2026-10-22T03:59:35.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T04:59:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113118041970012322"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1818675719918305282",
+          "start": 0,
+          "username": "NANASAN_XD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113118041970012322",
+    "in_reply_to_user_id": "1818675719918305282",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113112592814363018",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NANASAN_XD ༼つ◕_◕༽つ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1760,
+        "height": 720,
+        "media_key": "7_2113112576276262912",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2113112576276262912/pu/img/PvuKwXSkZHxQt3-i.jpg",
+        "public_metrics": {
+          "view_count": 1
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2113112576276262912/pu/vid/avc1/476x270/IZzAx5B8xXvTRIgq.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2113112576276262912/pu/vid/avc1/634x360/6QZOzBurYeE8TTHq.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2113112576276262912/pu/vid/avc1/1270x720/ldJ-NesjXp7Vku0C.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2113112576276262912/pu/pl/hUe0HXm61GhnuzSi.m3u8?tag=12"
+          }
+        ],
+        "width": 1270
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1628965541057642496",
+        "conversation_id": "2113112592814363018",
+        "created_at": "2026-10-22T03:59:35.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:59:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113118041970012322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1818675719918305282",
+              "start": 0,
+              "username": "NANASAN_XD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113118041970012322",
+        "in_reply_to_user_id": "1818675719918305282",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113112592814363018",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NANASAN_XD ༼つ◕_◕༽つ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2113112576276262912"
+          ]
+        },
+        "author_id": "1818675719918305282",
+        "conversation_id": "2113112592814363018",
+        "created_at": "2026-10-22T03:37:56.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:37:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113112592814363018"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TDCXnR68X0",
+              "end": 47,
+              "expanded_url": "https://x.com/NANASAN_XD/status/2113112592814363018/video/1",
+              "media_key": "7_2113112576276262912",
+              "start": 24,
+              "url": "https://t.co/TDCXnR68X0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113112592814363018",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_2113112576276262912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "130斤的时候穿110斤的衣服，感觉要撑爆了。 https://t.co/TDCXnR68X0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-02-24T03:50:29.000Z",
+        "description": "你好，欢迎光临！岁月的车轮，抵挡不住热烈的回忆与现实的温情！祝各位永远幸福！ヾ(≧∪≦*)ノ〃不是沃玛本尊，本尊请左转：@_Warma_\nP.S.：本账号所有言论仅代表个人观点，且在任何情况下，均不代表Warma本尊看法！˃ʍ˂\n互Fo赛高，沃欢迎各位啦~(｡･∀･)ﾉﾞ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 60,
+                "username": "_Warma_"
+              }
+            ]
+          }
+        },
+        "id": "1628965541057642496",
+        "is_identity_verified": false,
+        "location": "忆雨座-沃玛星",
+        "most_recent_tweet_id": "2113118041970012322",
+        "name": "Warma广场",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628965541057642496/1750075070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058929305879756800/z9OXaqTL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5529,
+          "following_count": 7497,
+          "like_count": 681,
+          "listed_count": 7,
+          "media_count": 589,
+          "tweet_count": 14284
+        },
+        "url": "",
+        "username": "Warma_Plaza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-31T15:51:03.000Z",
+        "description": "勉强活过来了 hrt 24.7.7 165/60 \nVRchat/机车/DIY/天文/调香/电气\n欢迎同类互fo~\n小可爱 @xinya091027\n好妹妹 @Surgai_Nya",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 62,
+                "username": "xinya091027"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "Surgai_Nya"
+              }
+            ]
+          }
+        },
+        "id": "1818675719918305282",
+        "is_identity_verified": false,
+        "location": "0.91 km",
+        "most_recent_tweet_id": "2113112592814363018",
+        "name": "NANASAN🍥",
+        "pinned_tweet_id": "2076016362049372167",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1818675719918305282/1784654174",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079616452810969088/lKZc7ZPU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1050,
+          "following_count": 165,
+          "like_count": 6002,
+          "listed_count": 5,
+          "media_count": 130,
+          "tweet_count": 862
+        },
+        "url": "",
+        "username": "NANASAN_XD",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
